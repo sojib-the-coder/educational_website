@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1120">
+  <meta name="description" content="আলোক একাডেমি — ক্লাস ৫ থেকে ১২-এর অনলাইন কোর্স ও ফ্রি ভিডিও ক্লাস।">
+  <title>আলোক একাডেমি | অনলাইন লার্নিং</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true"><img class="intro-logo" src="logo.png" alt=""><div class="intro-line"></div></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <!-- logo here -->
+        <span class="brand-art">
+          <img class="brand-logo" src="logo.png" alt="BE BOLD Men's Clothing">
+          <span class="bb-cover" aria-hidden="true"><span class="bb-motion">BB</span></span>
+        </span>
+      </a>
+      <button class="hamburger" id="menuToggle" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="navigation">☰</button>
+      <nav id="navigation" class="navigation" aria-label="প্রধান নেভিগেশন">
+        <a href="index.html">হোম</a>
+        <div class="dropdown">
+          <button id="courseMenu" aria-expanded="false">কোর্সসমূহ ▾</button>
+          <div class="dropdown-list">
+            <a href="courses_5_8.html" data-filter-link="junior">ক্লাস ৫–৮</a>
+            <a href="courses_11_12.html" data-filter-link="ssc">এসএসসি ৯–১০</a>
+            <a href="courses.9_10.html" data-filter-link="hsc">এইচএসসি ১১–১২</a>
+          </div>
+        </div>
+        <a href="free_courses.html">ফ্রি কোর্স</a>
+        <a href="book_store.html">বুক স্টোর</a>
+        <a href="routine_blog.css">রুটিন ও ব্লগ</a>
+        <a href="contact.html">যোগাযোগ</a>
+      </nav>
+      <button class="btn primary nav-cta" data-enroll="সাধারণ ভর্তি">লগইন / ভর্তি হোন</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge"><i></i> স্মার্ট প্রস্তুতি, আত্মবিশ্বাসী ভবিষ্যৎ</span>
+          <h1>ঘরে বসেই হোক ক্লাস ৫ থেকে ১২-এর <em>সেরা প্রস্তুতি</em></h1>
+          <p>অভিজ্ঞ শিক্ষকের ক্লাস, নিয়মিত পরীক্ষা আর সহজ নোটের মাধ্যমে নিজের গতিতে এগিয়ে চলো।</p>
+          <div class="actions">
+            <a class="btn primary" href="#courses">শেখা শুরু করুন →</a>
+            <button class="btn outline" id="demoBtn">▷ ফ্রি ডেমো ক্লাস দেখুন</button>
+          </div>
+          <a class="helpline" href="tel:+8801710740447">☎ হেল্পলাইন ০১৭১০৭৪০৪৪৭</a>
+        </div>
+        <div class="slider" aria-label="ক্যাম্পেইন ব্যানার">
+          <div class="slides">
+            <!-- REPLACE IMAGE HERE: Slide 1 -->
+            <img class="slide active" src="amader_book_store/WhatsApp Image 2026-12-30 at 12.15.35 AM (1).jpeg" alt="এসএসসি প্রস্তুতি ক্যাম্পেইন">
+            <!-- REPLACE IMAGE HERE: Slide 2 -->
+            <img class="slide" src="amader_book_store/WhatsApp Image 2026-12-30 at 12.15.35 AM.jpeg" alt="এইচএসসি প্রস্তুতি ক্যাম্পেইন">
+            <!-- REPLACE IMAGE HERE: Slide 3 -->
+            <img class="slide" src="amader_book_store/WhatsApp Image 2026-12-30 at 12.15.34 AM (3).jpeg" alt="জুনিয়র ক্লাস ক্যাম্পেইন">
+            <!-- REPLACE IMAGE HERE: Slide 4 -->
+            <img class="slide" src="amader_book_store/WhatsApp Image 2026-12-30 at 12.15.34 AM (2).jpeg" alt="ফ্রি ক্লাস ক্যাম্পেইন">
+          </div>
+          <div class="slider-controls">
+            <button id="prevSlide" aria-label="আগের ব্যানার">←</button>
+            <div id="slideDots" class="dots"></div>
+            <button id="nextSlide" aria-label="পরের ব্যানার">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="stats container" aria-label="একাডেমির পরিসংখ্যান">
+      <div><strong data-count="50000" data-suffix="+">৫০,০০০+</strong><span>শিক্ষার্থী</span></div>
+      <div><strong data-count="120" data-suffix="+">১২০+</strong><span>একাডেমিক কোর্স</span></div>
+      <div><strong data-count="4.9" data-suffix="/৫">৪.৯/৫</strong><span>শিক্ষার্থী রেটিং</span></div>
+      <div><strong>২৪/৭</strong><span>মেন্টর সাপোর্ট</span></div>
+    </section>
+    <section class="section container" id="categories">
+      <div class="section-head reveal"><span class="eyebrow">শ্রেণি অনুযায়ী</span><h2>তোমার শেখার পথ বেছে নাও</h2><p>নিজের শ্রেণি অনুযায়ী কোর্স খুঁজে নাও।</p></div>
+      <div class="category-grid">
+        <a class="panel category reveal" href="#courses" data-filter-link="junior"><span>০১</span><h3>ক্লাস ৫ - ৮</h3><p>জুনিয়র সেকশন</p></a>
+        <a class="panel category reveal" href="#courses" data-filter-link="ssc"><span>০২</span><h3>ক্লাস ৯ - ১০</h3><p>এসএসসি · বিজ্ঞান, মানবিক, বাণিজ্য</p></a>
+        <a class="panel category reveal" href="#courses" data-filter-link="hsc"><span>০৩</span><h3>ক্লাস ১১ - ১২</h3><p>এইচএসসি একাডেমিক</p></a>
+        <a class="panel category reveal" href="#courses" data-filter-link="skill"><span>০৪</span><h3>স্কিল ডেভেলপমেন্ট</h3><p>নতুন দক্ষতা শেখো</p></a>
+      </div>
+    </section>
+    <section class="section tinted" id="courses">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">কোর্স ক্যাটালগ</span><h2>জনপ্রিয় ও পেইড কোর্স</h2><p>পছন্দের কোর্সটি বেছে নিয়ে ভর্তি হোন।</p></div>
+        <div class="filters" id="filters" aria-label="কোর্স ফিল্টার">
+          <button class="selected" data-filter="all">সব কোর্স</button>
+          <button data-filter="junior">ক্লাস ৫-৮</button>
+          <button data-filter="ssc">এসএসসি (৯-১০)</button>
+          <button data-filter="hsc">এইচএসসি (১১-১২)</button>
+          <button data-filter="free">ফ্রি কোর্স</button>
+          <button data-filter="paid">পেইড কোর্স</button>
+        </div>
+        <div class="course-grid" id="courseGrid">
+          <article class="panel course-card" data-category="junior" data-price="1250">
+            <!-- কোর্স 1 এর ছবি   -->
+            <img class="cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 1.48.36 AM (1).jpeg" alt="জুনিয়র গণিত" loading="lazy">
+            <div class="card-body">
+              <span class="tag">ক্লাস ৫–৮</span><h3>জুনিয়র গণিত</h3>
+              <p>শিক্ষক নুসরাত</p><p>৪০ ক্লাস · ১০ পরীক্ষা</p>
+              <div class="price">৳ ১,২৫০ <del>৳ ১,৫০০</del></div>
+              <button class="btn primary enroll" type="button">ভর্তি হোন →</button>
+            </div>
+          </article>
+
+          <article class="panel course-card" data-category="ssc" data-price="1250">
+            <!-- কোর্স 2 এর ছবি -->
+            <img class="cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 1.48.36 AM.jpeg" alt="এসএসসি পদার্থবিজ্ঞান" loading="lazy">
+            <div class="card-body">
+              <span class="tag">এসএসসি</span><h3>এসএসসি পদার্থবিজ্ঞান</h3>
+              <p>শিক্ষক রায়হান</p><p>৬০ ক্লাস · ১৫ পরীক্ষা</p>
+              <div class="price">৳ ১,২৫০ <del>৳ ১,৭০০</del></div>
+              <button class="btn primary enroll" type="button">ভর্তি হোন →</button>
+            </div>
+          </article>
+
+          <article class="panel course-card" data-category="hsc" data-price="1250">
+            <!-- কোর্স 3 এর ছবি  -->
+            <img class="cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 1.48.35 AM (2).jpeg" alt="এইচএসসি রসায়ন" loading="lazy">
+            <div class="card-body">
+              <span class="tag">এইচএসসি</span><h3>এইচএসসি রসায়ন</h3>
+              <p>শিক্ষক সুমাইয়া</p><p>৫৫ ক্লাস · ১২ পরীক্ষা</p>
+              <div class="price">৳ ১,২৫০ <del>৳ ১,৬০০</del></div>
+              <button class="btn primary enroll" type="button">ভর্তি হোন →</button>
+            </div>
+          </article>
+
+          <article class="panel course-card" data-category="ssc" data-price="1250">
+            <!-- কোর্স 4 এর ছবি  -->
+            <img class="cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 1.48.35 AM (1).jpeg" alt="এসএসসি ইংরেজি" loading="lazy">
+            <div class="card-body">
+              <span class="tag">এসএসসি</span><h3>এসএসসি ইংরেজি</h3>
+              <p>শিক্ষক তানভীর</p><p>৩৫ ক্লাস · ৮ পরীক্ষা</p>
+              <div class="price">৳ ১,২৫০ <del>৳ ১,৪৫০</del></div>
+              <button class="btn primary enroll" type="button">ভর্তি হোন →</button>
+            </div>
+          </article>
+
+          <article class="panel course-card" data-category="hsc" data-price="1250">
+            <!-- কোর্স 5 এর ছবি  -->
+            <img class="cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 1.48.35 AM.jpeg" alt="এইচএসসি উচ্চতর গণিত" loading="lazy">
+            <div class="card-body">
+              <span class="tag">এইচএসসি</span><h3>এইচএসসি উচ্চতর গণিত</h3>
+              <p>শিক্ষক মাহিন</p><p>৬৫ ক্লাস · ১৬ পরীক্ষা</p>
+              <div class="price">৳ ১,২৫০ <del>৳ ১,৮০০</del></div>
+              <button class="btn primary enroll" type="button">ভর্তি হোন →</button>
+            </div>
+          </article>
+
+          <article class="panel course-card" data-category="skill" data-price="0">
+            <!-- কোর্স 6 এর ছবি  -->
+            <img class="cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 1.48.34 AM.jpeg" alt="বেসিক কম্পিউটার স্কিল" loading="lazy">
+            <div class="card-body">
+              <span class="tag">স্কিল</span><h3>বেসিক কম্পিউটার স্কিল</h3>
+              <p>শিক্ষক রাফি</p><p>১২ ফ্রি ক্লাস</p>
+              <div class="price">ফ্রি </div>
+              <button class="btn primary enroll" type="button">ভর্তি হোন →</button>
+            </div>
+          </article>
+        </div>
+        <p id="emptyCourses" hidden>এই বিভাগে এখন কোনো কোর্স নেই।</p>
+      </div>
+    </section>
+    <section class="section container" id="free">
+      <div class="section-head reveal"><span class="eyebrow">বিনা খরচে শেখো</span><h2>ফ্রি ভিডিও ক্লাসসমূহ</h2></div>
+      <div class="video-grid">
+        <article class="panel reveal">
+          <!-- ========================================== -->
+          <!-- REPLACE VIDEO FILE OR YOUTUBE LINK BELOW -->
+          <!-- ========================================== -->
+          <iframe data-youtube="https://youtu.be/UFufAf_XLS4?si=6F6y8YBtLE1vjBv9" title="ইউটিউব ডেমো ক্লাস" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <div class="card-body"><span class="tag">FREE / ফ্রি</span><h3>গণিতের সহজ সূত্র</h3></div>
+        </article>
+        <article class="panel reveal">
+          <!-- ========================================== -->
+          <!-- REPLACE VIDEO FILE OR YOUTUBE LINK BELOW -->
+          <!-- ========================================== -->
+          <iframe data-youtube="https://youtu.be/Mh5-LPTNSzo?si=4zbxv4bTili0eoQm" title="ইউটিউব ডেমো ক্লাস" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <div class="card-body"><span class="tag">FREE / ফ্রি</span><h3>বিজ্ঞানের মৌলিক ধারণা</h3></div>
+        </article>
+        <article class="panel reveal">
+          <!-- ========================================== -->
+          <!-- REPLACE VIDEO FILE OR YOUTUBE LINK BELOW -->
+          <!-- ========================================== -->
+          <iframe data-youtube="https://youtu.be/NpCjt0Ohaig?si=VCQMGO10abTt4RRQ" title="ইংরেজি ব্যাকরণ পরিচিতি" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <div class="card-body"><span class="tag">FREE / ফ্রি</span><h3>ইংরেজি ব্যাকরণ পরিচিতি</h3></div>
+        </article>
+      </div>
+    </section>
+    <section class="section tinted" id="books">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">বই ও নোট</span><h2>আমাদের বুক স্টোর</h2></div>
+        <div class="four-grid" id="bookGrid">
+          <article class="panel reveal">
+            <!-- বই ১-এর ছবি  -->
+            <img class="book-cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 12.39.35 AM (1).jpeg" alt="গণিত গাইডের প্রচ্ছদ" loading="lazy">
+            <div class="card-body">
+              <h3>গণিত গাইড</h3><p>BE BOLD সম্পাদনা পর্ষদ</p>
+              <div class="price">৳ ৩৫০</div>
+              <button class="btn outline" type="button">অর্ডার করুন</button>
+            </div>
+          </article>
+          <article class="panel reveal">
+            <!-- বই ২-এর ছবি  -->
+            <img class="book-cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 12.39.34 AM (1).jpeg" alt="পদার্থবিজ্ঞান নোটের প্রচ্ছদ" loading="lazy">
+            <div class="card-body">
+              <h3>পদার্থবিজ্ঞান নোট</h3><p>BE BOLD সম্পাদনা পর্ষদ</p>
+              <div class="price">৳ ৪২০</div>
+              <button class="btn outline" type="button">অর্ডার করুন</button>
+            </div>
+          </article>
+          <article class="panel reveal">
+            <!-- বই ৩-এর ছবি  -->
+            <img class="book-cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 1.03.08 AM.jpeg" alt="রসায়ন গাইডের প্রচ্ছদ" loading="lazy">
+            <div class="card-body">
+              <h3>রসায়ন গাইড</h3><p>BE BOLD সম্পাদনা পর্ষদ</p>
+              <div class="price">৳ ৩৯০</div>
+              <button class="btn outline" type="button">অর্ডার করুন</button>
+            </div>
+          </article>
+          <article class="panel reveal">
+            <!-- বই ৪-এর ছবি  -->
+            <img class="book-cover" src="amader_book_store/WhatsApp Image 2026-12-30 at 12.39.34 AM.jpeg" alt="ইংরেজি লেকচার শিটের প্রচ্ছদ" loading="lazy">
+            <div class="card-body">
+              <h3>ইংরেজি লেকচার শিট</h3><p>BE BOLD সম্পাদনা পর্ষদ</p>
+              <div class="price">৳ ২৫০</div>
+              <button class="btn outline" type="button">অর্ডার করুন</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section container" id="teachers">
+      <div class="section-head reveal"><span class="eyebrow">মেন্টর পরিচিতি</span><h2>আমাদের অভিজ্ঞ শিক্ষকরা</h2></div>
+      <div class="four-grid" id="teacherGrid">
+        <article class="panel teacher reveal">
+          <!-- প্রথম শিক্ষকের ছবি  -->
+          <img src="amader_book_store/WhatsApp Image 2026-12-30 at 1.03.08 AM (3).jpeg" alt="নুসরাত জাহান" loading="lazy">
+          <div class="card-body"><span class="tag">DU</span><h3>নুসরাত জাহান</h3><p>গণিত</p></div>
+        </article>
+        <article class="panel teacher reveal">
+          <!-- দ্বিতীয় শিক্ষকের ছবি -->
+          <img src="amader_book_store/WhatsApp Image 2026-12-30 at 1.03.09 AM.jpeg" alt="রায়হান আহমেদ" loading="lazy">
+          <div class="card-body"><span class="tag">BUET</span><h3>রায়হান আহমেদ</h3><p>পদার্থবিজ্ঞান</p></div>
+        </article>
+        <article class="panel teacher reveal">
+          <!-- তৃতীয় শিক্ষকের ছবি  -->
+          <img src="amader_book_store/WhatsApp Image 2026-12-30 at 1.03.08 AM (1).jpeg" alt="সুমাইয়া ইসলাম" loading="lazy">
+          <div class="card-body"><span class="tag">DU</span><h3>সুমাইয়া ইসলাম</h3><p>রসায়ন</p></div>
+        </article>
+        <article class="panel teacher reveal">
+          <!-- চতুর্থ শিক্ষকের ছবি  -->
+          <img src="amader_book_store/WhatsApp Image 2026-12-30 at 1.03.08 AM (2).jpeg" alt="তানভীর হাসান" loading="lazy">
+          <div class="card-body"><span class="tag">DMC</span><h3>তানভীর হাসান</h3><p>বিজ্ঞান</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="section tinted" id="reviews">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">শিক্ষার্থীদের কথা</span><h2>যারা শিখেছে, তারা যা বলে</h2></div>
+        <div class="video-grid" id="reviewGrid"></div>
+      </div>
+    </section>
+    <section class="section narrow" id="faq">
+      <div class="section-head reveal"><span class="eyebrow">সহায়তা</span><h2>সাধারণ জিজ্ঞাসা</h2></div>
+      <div class="faq-list">
+        <details><summary>কীভাবে ভর্তি হব?</summary><p>কোর্স বেছে নিয়ে ভর্তি বাটনে চাপুন এবং যোগাযোগের তথ্য দিন।</p></details>
+        <details><summary>ফ্রি ক্লাস দেখা যাবে?</summary><p>হ্যাঁ, ফ্রি ভিডিও ক্লাসসমূহ বিভাগে নমুনা ক্লাস পাবেন।</p></details>
+        <details><summary>মোবাইলে ক্লাস করা যাবে?</summary><p>হ্যাঁ, মোবাইল ব্রাউজার থেকেও পেজ ব্যবহার করা যায়।</p></details>
+        <details><summary>কোর্সে পরীক্ষা আছে?</summary><p>কোর্স কার্ডে ক্লাস ও পরীক্ষার সংখ্যা দেখুন।</p></details>
+        <details><summary>সহায়তা পাব কীভাবে?</summary><p>হেল্পলাইনে কল করুন অথবা যোগাযোগ বিভাগ থেকে বার্তা পাঠান।</p></details>
+      </div>
+    </section>
+    <section class="section tinted" id="community">
+      <div class="container community-grid">
+        <div class="panel community-card reveal">
+          <span class="eyebrow">কমিউনিটি</span><h2>একসাথে এগিয়ে চলো</h2>
+          <p>রুটিন, পড়াশোনার টিপস ও নতুন ক্লাসের খবর পেতে আমাদের সঙ্গে থাকো।</p>
+          <!-- REPLACE Facebook group URL -->
+          <a class="btn outline" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook কমিউনিটি ↗</a>
+          <a class="helpline" href="tel:+8801710740447">☎ সাপোর্ট · সকাল ১০টা – রাত ১০টা</a>
+        </div>
+        <div class="panel">
+          <!-- ========================================== -->
+          <!-- REPLACE VIDEO FILE OR YOUTUBE LINK BELOW -->
+          <!-- ========================================== -->
+          <iframe src="https://www.youtube.com/embed/s4J4npXZPzY" title="ইউটিউব ক্লাস প্রিভিউ" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div><a class="brand" href="#home">
+        <!--  logo here-->
+        <span class="brand-art">
+          <img class="brand-logo" src="logo.png" alt="BE BOLD Men's Clothing">
+          <span class="bb-cover" aria-hidden="true"><span class="bb-motion">BB</span></span>
+        </span>
+      </a><p>নিজের গতিতে শেখার অনলাইন প্ল্যাটফর্ম।</p></div>
+      <div><h3>দ্রুত লিংক</h3><a href="index.html">হোম</a><a href="#courses">কোর্সসমূহ</a><a href="free_courses.html">ফ্রি ক্লাস</a><a href="#">সাধারণ জিজ্ঞাসা</a></div>
+      <div><h3>শেখার রিসোর্স</h3><a href="book_store.html">বুক স্টোর</a><a href="#"></a><a href="routine_blog.html">রুটিন ও ব্লগ</a></div>
+      <div><h3>যোগাযোগ</h3><a href="tel:+8801710740447">০১৭১০৭৪০৪৪৭</a><a href="mailto:hello@example.com">hello@example.com</a><p>সকাল ১০টা – রাত ১০টা</p></div>
+    </div>
+    <div class="container footer-extra">
+      <div><h3>অ্যাপ ডাউনলোড</h3>
+        <!-- App link -->
+        <a href="#contact"><img src="#" width="250px" alt="Google Play"></a>
+        <a href="#contact"><img src="#" width="250px" alt="App Store"></a>
+      </div>
+      <div><h3>পেমেন্ট পদ্ধতি</h3>
+        <!--  Payment icons -->
+        <div class="footer-payment-methods"><img src="#" alt="বিকাশ">
+        <img src="#" alt="নগদ">
+        <img src="#" alt="রকেট"></div>
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> আলোক একাডেমি · সর্বস্বত্ব সংরক্ষিত</div>
+  </footer>
+  <dialog id="videoModal" class="modal">
+    <div class="modal-head"><h2>ফ্রি ডেমো ক্লাস</h2><button data-close="videoModal" aria-label="বন্ধ করুন">×</button></div>
+    <!-- ========================================== -->
+    <!-- REPLACE VIDEO FILE OR YOUTUBE LINK BELOW -->
+    <!-- ========================================== -->
+          <iframe id="demoVideo" data-youtube="" title="ইউটিউব ডেমো ক্লাস" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </dialog>
+  <dialog id="enrollModal" class="modal small-modal">
+    <div class="modal-head"><h2 id="enrollTitle">ভর্তি হোন</h2><button data-close="enrollModal" aria-label="বন্ধ করুন">×</button></div>
+    <form id="enrollForm">
+      <label>নাম <input name="name" required autocomplete="name"></label>
+      <label>ফোন নম্বর <input name="phone" type="tel" required pattern="01[0-9]{9}" placeholder="01XXXXXXXXX" autocomplete="tel"></label>
+      <button class="btn primary" type="submit">WhatsApp-এ অনুরোধ পাঠান</button>
+      <p id="formStatus" role="status"></p>
+    </form>
+  </dialog>
+  <script>
+    // Replace with your own support number, including country code.
+    const SUPPORT_WHATSAPP = "8801626360806";
+    const $ = (s) => document.querySelector(s);
+    const $$ = (s) => [...document.querySelectorAll(s)];
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const bn = (n) => Number(n).toLocaleString("bn-BD");
+    $("#year").textContent = new Date().getFullYear().toLocaleString("bn-BD", {useGrouping:false});
+    const hideLoader = () => $("#preloader").classList.add("done");
+    if (reduced) hideLoader();
+    else { setTimeout(hideLoader, 1000); }
+
+    const nav = $("#navigation"), menu = $("#menuToggle"), dropdown = $(".dropdown");
+    function closeNav() {
+      nav.classList.remove("open"); menu.setAttribute("aria-expanded", "false");
+      dropdown.classList.remove("open"); $("#courseMenu").setAttribute("aria-expanded", "false");
+    }
+    menu.addEventListener("click", () => {
+      const open = nav.classList.toggle("open"); menu.setAttribute("aria-expanded", String(open));
+    });
+    $("#courseMenu").addEventListener("click", () => {
+      const open = dropdown.classList.toggle("open"); $("#courseMenu").setAttribute("aria-expanded", String(open));
+    });
+    nav.querySelectorAll("a").forEach(a => a.addEventListener("click", closeNav));
+    document.addEventListener("click", e => { if (!dropdown.contains(e.target) && !menu.contains(e.target) && !nav.contains(e.target)) closeNav(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeNav(); });
+
+    const slides = $$(".slide"), dots = $("#slideDots"), slider = $(".slider");
+    let current = 0, timer;
+    slides.forEach((s,i) => {
+      const b = document.createElement("button"); b.setAttribute("aria-label", "ব্যানার " + bn(i+1));
+      b.addEventListener("click", () => {showSlide(i); restart();}); dots.append(b);
+    });
+    function showSlide(i) {
+      current = (i + slides.length) % slides.length;
+      slides.forEach((s,j) => {s.classList.toggle("active", j===current); s.setAttribute("aria-hidden", String(j!==current));});
+      [...dots.children].forEach((d,j) => {d.classList.toggle("active", j===current); d.setAttribute("aria-current", String(j===current));});
+    }
+    function restart() { clearInterval(timer); if (!reduced && !document.hidden) timer = setInterval(() => showSlide(current+1), 5500); }
+    $("#prevSlide").onclick = () => {showSlide(current-1); restart();};
+    $("#nextSlide").onclick = () => {showSlide(current+1); restart();};
+    slider.addEventListener("mouseenter", () => clearInterval(timer));
+    slider.addEventListener("mouseleave", restart);
+    slider.addEventListener("focusin", () => clearInterval(timer));
+    slider.addEventListener("focusout", e => {if (!slider.contains(e.relatedTarget)) restart();});
+    document.addEventListener("visibilitychange", restart);
+    showSlide(0); restart();
+
+    // Edit course information and image URLs here.
+    document.querySelectorAll("#courseGrid .course-card").forEach(card => {
+      card.querySelector(".enroll").addEventListener("click", () =>
+        openEnroll(card.querySelector("h3").textContent, true));
+    });
+    function filterCourses(filter) {
+      $$("#filters button").forEach(b => {b.classList.toggle("selected", b.dataset.filter===filter); b.setAttribute("aria-pressed", String(b.dataset.filter===filter));});
+      let count = 0;
+      $$(".course-card").forEach(c => {
+        const show = filter==="all" || c.dataset.category===filter || (filter==="free" && +c.dataset.price===0) || (filter==="paid" && +c.dataset.price>0);
+        c.hidden = !show; if (show) count++;
+      });
+      $("#emptyCourses").hidden = count>0;
+    }
+    $$("#filters button").forEach(b => b.onclick = () => filterCourses(b.dataset.filter));
+    $$("[data-filter-link]").forEach(a => a.onclick = () => filterCourses(a.dataset.filterLink));
+    filterCourses("all");
+
+    $$("#bookGrid .panel").forEach(card => {
+      card.querySelector("button").onclick = () => openEnroll(card.querySelector("h3").textContent + " অর্ডার");
+    });
+    [["সাদিয়া","ক্লাস ১০","ক্লাসগুলো সহজভাবে বুঝতে পেরেছি।"],["আরিফ","ক্লাস ১২","নিয়মিত পরীক্ষায় প্রস্তুতি গুছিয়ে নিতে সুবিধা হয়েছে।"],["মেহজাবিন","ক্লাস ৮","ছোট ছোট নোট পড়তে ভালো লাগে।"]].forEach(([name,cl,review],i) => {
+      const card = document.createElement("article"); card.className="panel review reveal";
+      card.innerHTML = `<!-- REPLACE IMAGE HERE: Student photo -->
+      <img src="https://placehold.co/80x80/151F32/38BDF8?text=S${i+1}" alt="" loading="lazy">
+      <h3>${name} · ${cl}</h3><p>“${review}”</p>`; $("#reviewGrid").append(card);
+    });
+    $("#demoBtn").onclick = () => $("#videoModal").showModal();
+    $("#videoModal").addEventListener("close", () => { const frame = $("#demoVideo"); if (frame) frame.src = frame.src; });
+    let courseOrder = false;
+    function openEnroll(name, isCourse = false) {
+      courseOrder = isCourse;
+      $("#enrollTitle").textContent = name; $("#enrollForm").reset(); $("#formStatus").textContent="";
+      $("#enrollModal").showModal();
+    }
+    $$("[data-enroll]").forEach(b => b.onclick = () => openEnroll(b.dataset.enroll));
+    $$("[data-close]").forEach(b => b.onclick = () => document.getElementById(b.dataset.close).close());
+    $("#enrollForm").addEventListener("submit", e => {
+      e.preventDefault(); const f = new FormData(e.target);
+      const msg = `ভর্তি/অর্ডার: ${$("#enrollTitle").textContent}\nনাম: ${f.get("name")}\nফোন: ${f.get("phone")}
+${courseOrder ? "অনুগ্রহ করে ভর্তি নিশ্চিত করে কোর্সের অ্যাক্সেস লিংক পাঠান।" : ""}`;
+      const a = document.createElement("a"); a.href = "https://wa.me/" + SUPPORT_WHATSAPP + "?text=" + encodeURIComponent(msg);
+      a.target="_blank"; a.rel="noopener noreferrer"; a.click();
+      $("#formStatus").textContent="WhatsApp খুলে বার্তাটি পাঠিয়ে দিন।";
+    });
+    $$(".faq-list details").forEach(d => d.addEventListener("toggle", () => {
+      if (d.open) $$(".faq-list details").forEach(other => {if (other!==d) other.open=false;});
+    }));
+    if (!reduced && "IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => entries.forEach(e => {
+        if (e.isIntersecting) {e.target.classList.add("visible"); observer.unobserve(e.target);}
+      }), {threshold:0.12});
+      $$(".reveal").forEach((el,i) => {el.style.setProperty("--delay", (i%4)*65+"ms"); el.classList.add("pending"); observer.observe(el);});
+
+    }
+  </script>
+
+  <script>
+    (() => {
+      const stats = document.querySelector(".stats");
+      if (!stats || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const numbers = [...stats.querySelectorAll("[data-count]")];
+      function startCounters() {
+        numbers.forEach((el, index) => {
+          const target = Number(el.dataset.count);
+          const suffix = el.dataset.suffix || "";
+          const decimals = Number.isInteger(target) ? 0 : 1;
+          const formatter = new Intl.NumberFormat("bn-BD", {
+            minimumFractionDigits: decimals,
+            maximumFractionDigits: decimals
+          });
+          const delay = index * 120;
+          let start;
+          function frame(now) {
+            if (start === undefined) start = now;
+            const progress = Math.max(0, Math.min((now - start - delay) / 1600, 1));
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = formatter.format(target * eased) + suffix;
+            if (progress < 1) requestAnimationFrame(frame);
+          }
+          requestAnimationFrame(frame);
+        });
+        const lastStat = stats.querySelector("div:last-child strong");
+        if (lastStat && lastStat.animate) {
+          lastStat.animate(
+            [{opacity: 0.4, transform: "scale(.85)"}, {opacity: 1, transform: "scale(1)"}],
+            {duration: 700, delay: 360, easing: "ease-out"}
+          );
+        }
+      }
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting)) {
+            observer.disconnect();
+            startCounters();
+          }
+        }, {threshold: 0.15});
+        observer.observe(stats);
+      } else {
+        startCounters();
+      }
+    })();
+  </script>
+
+<script>
+  // data-youtube এ সাধারণ YouTube লিংক 
+  (() => {
+    document.querySelectorAll("iframe[data-youtube]").forEach(frame => {
+      const value = frame.dataset.youtube.trim();
+      if (!value) {
+        frame.srcdoc = '<p style="font-family:sans-serif;color:#94a3b8;text-align:center;padding:20px">এখানে YouTube লিংক বসান</p>';
+        return;
+      }
+      try {
+        const url = new URL(value);
+        const host = url.hostname.toLowerCase();
+        const parts = url.pathname.split("/").filter(Boolean);
+        let id = "";
+        if (host === "youtu.be") id = parts[0] || "";
+        else if (["youtube.com", "www.youtube.com", "m.youtube.com", "www.youtube-nocookie.com"].includes(host)) {
+          id = url.searchParams.get("v") || (["embed", "shorts", "live"].includes(parts[0]) ? parts[1] : "") || "";
+        }
+        if (!/^[A-Za-z0-9_-]{11}$/.test(id)) throw new Error("Invalid YouTube link");
+        frame.src = "https://www.youtube-nocookie.com/embed/" + id;
+      } catch {
+        frame.srcdoc = '<p style="color:#94a3b8;text-align:center">সঠিক YouTube লিংক দিন</p>';
+      }
+    });
+  })();
+</script>
+</body>
+</html>

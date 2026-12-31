@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1120">
+  <title>বুক স্টোর | আলোক একাডেমি</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="book_store.css">
+</head>
+<body>
+  <div class="preloader" id="loader" aria-hidden="true"><img class="intro-logo" src="logo.png" alt="" width="172" height="56"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <!--  LOGO IMAGE  -->
+        <img src="logo.png" alt="প্রতিষ্ঠানের লোগো" width="172" height="56">
+      </a>
+      <button class="hamburger" id="menuToggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="মেনু খুলুন">☰</button>
+      <nav class="navigation" id="navigation" aria-label="প্রধান নেভিগেশন">
+        <a href="index.html">হোম</a>
+        <div class="dropdown">
+          <button id="courseMenu" type="button" aria-expanded="false" aria-controls="courseLinks">কোর্সসমূহ ▾</button>
+          <div class="dropdown-list" id="courseLinks">
+            <a href="courses_5_8.html">ক্লাস ৫–৮</a>
+            <a href="courses.9_10.html">এসএসসি ৯–১০</a>
+            <a href="courses_11_12.html">এইচএসসি ১১–১২</a>
+          </div>
+        </div>
+        <a href="free_courses.html">ফ্রি কোর্স</a>
+        <a class="active" href="book_store.html" aria-current="page">বুক স্টোর</a>
+        <a href="routine_blog.html">রুটিন ও ব্লগ</a>
+        <a href="contact.html">যোগাযোগ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-trigger" id="cartButton" type="button" aria-label="অর্ডার কার্ট খুলুন">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 3h2l3 12h11l2-9H6M9 20h.01M18 20h.01" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span id="cartCount" class="cart-count" aria-live="polite">০</span>
+        </button>
+        <button class="btn primary nav-cta" id="loginButton" type="button">লগইন / ভর্তি হোন</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="book-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="ব্রেডক্রাম্ব"><a href="home.html">হোম</a><span>›</span><span aria-current="page">বুক স্টোর</span></nav>
+        <span class="badge"><i></i> সারা বাংলাদেশে হোম ডেলিভারি</span>
+        <h1>সেরা একাডেমিক গাইড ও <em>লেকচার শিট</em> সংগ্রহ করো</h1>
+        <p>ক্লাস ৫ থেকে ১২ পর্যন্ত বোর্ড পরীক্ষার শর্টকাট নোট, সৃজনশীল প্রশ্নব্যাংক ও সাজেশন বই—এখন সরাসরি তোমার ঠিকানায়।</p>
+        <div class="trust-row">
+          <span>✓ ক্যাশ অন ডেলিভারি</span>
+          <span>✓ দ্রুত ডেলিভারি (৪৮–৭২ ঘণ্টা)</span>
+          <span>✓ অভিজ্ঞ মেন্টরদের লেখা</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="books">
+      <div class="section-head">
+        <span class="eyebrow">একাডেমিক বুক স্টোর</span>
+        <h2>তোমার প্রস্তুতির জন্য বই</h2>
+        <p>শ্রেণি অনুযায়ী বই বেছে নাও, নমুনা পড়ো এবং কার্টে যোগ করো।</p>
+      </div>
+      <div class="filter-panel">
+        <div class="filters" id="filters" aria-label="বইয়ের বিভাগ">
+          <button type="button" class="selected" data-filter="all" aria-pressed="true">সব বই</button>
+          <button type="button" data-filter="junior" aria-pressed="false">ক্লাস ৫–৮</button>
+          <button type="button" data-filter="ssc" aria-pressed="false">এসএসসি (৯–১০)</button>
+          <button type="button" data-filter="hsc" aria-pressed="false">এইচএসসি (১১–১২)</button>
+          <button type="button" data-filter="suggestion" aria-pressed="false">প্রশ্নব্যাংক ও সাজেশন</button>
+        </div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="bookSearch" type="search" placeholder="বইয়ের নাম বা বিষয় খুঁজুন..." aria-label="বইয়ের নাম বা বিষয় খুঁজুন"></label>
+      </div>
+      <p id="resultCount" class="result-count" role="status" aria-live="polite"></p>
+      <div class="book-grid" id="bookGrid">
+        <article class="book-card panel" data-id="1" data-category="ssc" data-search="গণিত math ssc">
+          <!--  BOOK COVER IMAGE : SSC math -->
+          <div class="cover-wrap"><img src="book_product/WhatsApp Image 2026-12-29 at 7.00.29 PM.jpeg" alt="SSC গণিত বইয়ের প্রচ্ছদ" width="400" height="520" loading="lazy"><span class="discount">২৭% ছাড়</span></div>
+          <div class="book-info"><span class="tag">এসএসসি</span><h3>SSC গণিত শর্টকাট ও সূত্র সমগ্র</h3><p>লেখক · মাহিন ইসলাম</p><div class="price">৳ ৩৫০ <del>৳ ৪৮০</del></div>
+            <div class="card-actions"><button class="btn primary" data-add type="button">কার্টে যোগ করুন</button><button class="btn outline" data-preview type="button">একটু পড়ে দেখুন</button></div>
+          </div>
+        </article>
+        <article class="book-card panel" data-id="2" data-category="hsc" data-search="পদার্থবিজ্ঞান physics hsc">
+          <!--  BOOK COVER IMAGE : HSC podartho biggan  -->
+          <div class="cover-wrap"><img src="book_product/WhatsApp Image 2026-12-29 at 7.00.30 PM (1).jpeg" alt="HSC পদার্থবিজ্ঞান প্রচ্ছদ" width="400" height="520" loading="lazy"><span class="discount">২৫% ছাড়</span></div>
+          <div class="book-info"><span class="tag">এইচএসসি</span><h3>HSC পদার্থবিজ্ঞান ১ম ও ২য় পত্র লেকচার শিট</h3><p>লেখক · রায়হান আহমেদ</p><div class="price">৳ ৪৫০ <del>৳ ৬০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-add type="button">কার্টে যোগ করুন</button><button class="btn outline" data-preview type="button">একটু পড়ে দেখুন</button></div>
+          </div>
+        </article>
+        <article class="book-card panel" data-id="3" data-category="junior" data-search="বিজ্ঞান গণিত science math class 8">
+          <!-- REPLACE BOOK COVER IMAGE HERE: ক্লাস ৮ স্মার্ট গাইড -->
+          <div class="cover-wrap"><img src="book_product/WhatsApp Image 2026-12-29 at 7.00.30 PM (2).jpeg" alt="ক্লাস ৮ স্মার্ট গাইড প্রচ্ছদ" width="400" height="520" loading="lazy"><span class="discount">২০% ছাড়</span></div>
+          <div class="book-info"><span class="tag">ক্লাস ৮</span><h3>ক্লাস ৮ বিজ্ঞান ও গণিত স্মার্ট গাইড</h3><p>লেখক · নুসরাত জাহান</p><div class="price">৳ ৩২০ <del>৳ ৪০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-add type="button">কার্টে যোগ করুন</button><button class="btn outline" data-preview type="button">একটু পড়ে দেখুন</button></div>
+          </div>
+        </article>
+        <article class="book-card panel" data-id="4" data-category="ssc" data-search="ইংরেজি english grammar writing">
+          <!--  BOOK COVER IMAGE : SSC english -->
+          <div class="cover-wrap"><img src="book_product/WhatsApp Image 2026-12-29 at 7.00.30 PM.jpeg" alt="SSC ইংরেজি হ্যান্ডবুক প্রচ্ছদ" width="400" height="520" loading="lazy"><span class="discount">২০% ছাড়</span></div>
+          <div class="book-info"><span class="tag">এসএসসি</span><h3>SSC ইংরেজি গ্রামার ও রাইটিং হ্যান্ডবুক</h3><p>লেখক · তানভীর হাসান</p><div class="price">৳ ৩০০ <del>৳ ৩৭৫</del></div>
+            <div class="card-actions"><button class="btn primary" data-add type="button">কার্টে যোগ করুন</button><button class="btn outline" data-preview type="button">একটু পড়ে দেখুন</button></div>
+          </div>
+        </article>
+        <article class="book-card panel" data-id="5" data-category="hsc" data-search="আইসিটি প্রোগ্রামিং ict programming">
+          <!-- BOOK COVER IMAGE : HSC ICT -->
+          <div class="cover-wrap"><img src="book_product/WhatsApp Image 2026-12-29 at 7.00.31 PM (1).jpeg" alt="HSC ICT বইয়ের প্রচ্ছদ" width="400" height="520" loading="lazy"><span class="discount">২৫% ছাড়</span></div>
+          <div class="book-info"><span class="tag">এইচএসসি</span><h3>HSC ICT প্রোগ্রামিং ও শর্ট নোট</h3><p>লেখক · রাফি করিম</p><div class="price">৳ ৩০০ <del>৳ ৪০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-add type="button">কার্টে যোগ করুন</button><button class="btn outline" data-preview type="button">একটু পড়ে দেখুন</button></div>
+          </div>
+        </article>
+        <article class="book-card panel" data-id="6" data-category="suggestion" data-search="বোর্ড প্রশ্নব্যাংক সাজেশন board suggestion">
+          <!--  BOOK COVER IMAGE : বোর্ড প্রশ্নব্যাংক -->
+          <div class="cover-wrap"><img src="book_product/WhatsApp Image 2026-12-29 at 7.00.31 PM (2).jpeg" alt="বোর্ড প্রশ্নব্যাংক প্রচ্ছদ" width="400" height="520" loading="lazy"><span class="discount">৩০% ছাড়</span></div>
+          <div class="book-info"><span class="tag">প্রশ্নব্যাংক</span><h3>বোর্ড প্রশ্নব্যাংক ও ফাইনাল সাজেশন</h3><p>লেখক · আলোক মেন্টর টিম</p><div class="price">৳ ৪২০ <del>৳ ৬০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-add type="button">কার্টে যোগ করুন</button><button class="btn outline" data-preview type="button">একটু পড়ে দেখুন</button></div>
+          </div>
+        </article>
+        <article class="book-card panel" data-id="7" data-category="junior" data-search="গণিত ক্লাস ৫ math class 5">
+          <!--  BOOK COVER IMAGE : প্রাথমিক গণিত -->
+          <div class="cover-wrap"><img src="book_product/WhatsApp Image 2026-12-29 at 7.00.31 PM.jpeg" alt="ক্লাস ৫ গণিত প্রচ্ছদ" width="400" height="520" loading="lazy"><span class="discount">২০% ছাড়</span></div>
+          <div class="book-info"><span class="tag">ক্লাস ৫</span><h3>ক্লাস ৫ গণিত অনুশীলন বই</h3><p>লেখক · নুসরাত জাহান</p><div class="price">৳ ২৪০ <del>৳ ৩০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-add type="button">কার্টে যোগ করুন</button><button class="btn outline" data-preview type="button">একটু পড়ে দেখুন</button></div>
+          </div>
+        </article>
+        <article class="book-card panel" data-id="8" data-category="suggestion" data-search="এইচএসসি রসায়ন chemistry hsc suggestion">
+          <!--  BOOK COVER IMAGE : HSC রসায়ন সাজেশন -->
+          <div class="cover-wrap"><img src="book_product/WhatsApp Image 2026-12-29 at 7.00.32 PM.jpeg" alt="HSC রসায়ন সাজেশন প্রচ্ছদ" width="400" height="520" loading="lazy"><span class="discount">২৫% ছাড়</span></div>
+          <div class="book-info"><span class="tag">সাজেশন</span><h3>HSC রসায়ন মডেল টেস্ট ও সাজেশন</h3><p>লেখক · সুমাইয়া ইসলাম</p><div class="price">৳ ৩৭৫ <del>৳ ৫০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-add type="button">কার্টে যোগ করুন</button><button class="btn outline" data-preview type="button">একটু পড়ে দেখুন</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState" hidden>কোনো বই পাওয়া যায়নি। অন্য নাম বা বিভাগ দিয়ে খুঁজুন।</p>
+    </section>
+
+    <section class="section tinted" id="faq">
+      <div class="container narrow">
+        <div class="section-head"><span class="eyebrow">অর্ডার সহায়তা</span><h2>বই ডেলিভারি ও অর্ডার</h2></div>
+        <div class="faq">
+          <details><summary>বই হাতে পেতে কতদিন সময় লাগবে?</summary><p>সাধারণত ৪৮–৭২ ঘণ্টা সময় লাগতে পারে। এলাকার ভিত্তিতে সময় বদলাতে পারে।</p></details>
+          <details><summary>ক্যাশ অন ডেলিভারি সুবিধা আছে কি?</summary><p>অর্ডার নিশ্চিত করার সময় সাপোর্টের কাছে ক্যাশ অন ডেলিভারির সুবিধা যাচাই করুন।</p></details>
+          <details><summary>বইয়ের পিডিএফ কপি পাওয়া যাবে?</summary><p>কার্ডের এক প্রিভিউ বাটনে নমুনা পড়তে পারবেন। পূর্ণ পিডিএফের জন্য প্রকাশকের অনুমতি ও প্রাপ্যতা জানতে সাপোর্টে যোগাযোগ করুন।</p></details>
+          <details><summary>ডেলিভারি চার্জ কত?</summary><p>এই অর্ডার ফর্মে প্রতি অর্ডারে ৳ ৬০ ডেলিভারি চার্জ যোগ হয়। পাঠানোর আগে মোট টাকা দেখে নিন।</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html">
+        <!--  LOGO IMAGE  -->
+        <img src="logo.png" alt="প্রতিষ্ঠানের লোগো" width="172" height="56">
+      </a><p>নিজের গতিতে শেখার অনলাইন প্ল্যাটফর্ম।</p></div>
+      <div><h3>দ্রুত লিংক</h3><a href="index.html">হোম</a><a href="index.html#courses">কোর্সসমূহ</a><a href="free_courses.html">ফ্রি ক্লাস</a><a href="#">সাধারণ জিজ্ঞাসা</a></div>
+      <div><h3>শেখার রিসোর্স</h3><a href="book_store.html">বুক স্টোর</a><a href="#">শিক্ষকরা</a><a href="routine_blog.html">রুটিন ও ব্লগ</a></div>
+      <div><h3>যোগাযোগ</h3><a href="tel:+8801710740447">০১৭১০৭৪০৪৪৭</a><a href="mailto:hello@example.com">hello@example.com</a><p>সকাল ১০টা – রাত ১০টা</p></div>
+    </div>
+    <div class="container footer-extra">
+      <div><h3>অ্যাপ ডাউনলোড</h3>
+        <!--  IMAGE : app link -->
+        <a href="#"><img src="https://placehold.co/150x46/151F32/F8FAFC?text=Google+Play" alt="Google Play" loading="lazy"></a>
+        <a href="#"><img src="https://placehold.co/150x46/151F32/F8FAFC?text=App+Store" alt="App Store" loading="lazy"></a>
+      </div>
+      <div><h3>পেমেন্ট পদ্ধতি</h3>
+        <!--  IMAGE : পেমেন্ট আইকন -->
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=bKash" alt="বিকাশ" height="38" loading="lazy">
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=Nagad" alt="নগদ" height="38" loading="lazy">
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=Rocket" alt="রকেট" height="38" loading="lazy">
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> আলোক একাডেমি · সর্বস্বত্ব সংরক্ষিত</div>
+  </footer>
+
+  <dialog id="previewModal" class="modal" aria-labelledby="previewTitle">
+    <div class="modal-head"><h2 id="previewTitle">বইয়ের নমুনা</h2><button type="button" data-close aria-label="বন্ধ করুন">×</button></div>
+    <h3>সূচিপত্র</h3><ol id="chapterList"></ol>
+    <div class="sample-page"><span class="eyebrow" id="pageNumber"></span><h3 id="sampleHeading"></h3><p id="sampleText"></p></div>
+    <div class="pagination"><button class="btn outline" id="prevPage" type="button">আগের পৃষ্ঠা</button><button class="btn outline" id="nextPage" type="button">পরের পৃষ্ঠা</button></div>
+    <button class="btn primary" id="previewAdd" type="button">কার্টে যোগ করুন</button>
+  </dialog>
+  <dialog id="cartModal" class="modal drawer" aria-labelledby="cartTitle">
+    <div class="modal-head"><h2 id="cartTitle">আপনার অর্ডার কার্ট</h2><button type="button" data-close aria-label="কার্ট বন্ধ করুন">×</button></div>
+    <div id="cartItems"></div>
+    <div class="totals"><p><span>বইয়ের মূল্য</span><strong id="subtotal">৳ ০</strong></p><p><span>ডেলিভারি</span><strong id="delivery">৳ ০</strong></p><p class="total"><span>মোট</span><strong id="total">৳ ০</strong></p></div>
+    <form id="checkoutForm">
+      <h3>ডেলিভারির তথ্য</h3>
+      <label>নাম <input name="name" autocomplete="name" required maxlength="80"></label>
+      <label>ফোন নম্বর <input name="phone" type="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required></label>
+      <label>জেলা <input name="district" autocomplete="address-level2" required maxlength="80"></label>
+      <label>পূর্ণ ঠিকানা <textarea name="address" autocomplete="street-address" rows="3" required maxlength="500"></textarea></label>
+      <button class="btn primary" id="submitOrder" type="submit">WhatsApp-এ অর্ডার পাঠান</button>
+      <p id="orderStatus" role="status"></p>
+    </form>
+  </dialog>
+  <dialog id="loginModal" class="modal small-modal" aria-labelledby="loginTitle">
+    <div class="modal-head"><h2 id="loginTitle">লগইন / ভর্তি সহায়তা</h2><button type="button" data-close aria-label="বন্ধ করুন">×</button></div>
+    <p>অ্যাকাউন্ট বা ভর্তি সম্পর্কে জানতে সাপোর্টে যোগাযোগ করুন।</p>
+    <a class="btn primary" id="supportLink" href="https://wa.me/8801626360806" target="_blank" rel="noopener noreferrer">WhatsApp-এ যোগাযোগ করুন</a>
+  </dialog>
+
+  <script>
+    const $ = s => document.querySelector(s);
+    const $$ = s => [...document.querySelectorAll(s)];
+    //  WhatsApp নম্বর দেশ কোড।
+    const WHATSAPP = "8801626360806", DELIVERY = 60;
+    const bn = n => Number(n).toLocaleString("bn-BD");
+    const money = n => "৳ " + bn(n);
+    const normalize = s => s.toLowerCase().replace(/[০-৯]/g, n => String("০১২৩৪৫৬৭৮৯".indexOf(n))).trim();
+    $("#year").textContent = bn(new Date().getFullYear());
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) $("#loader").remove();
+    else setTimeout(() => $("#loader")?.classList.add("done"), 300);
+
+    const menu = $("#menuToggle"), nav = $("#navigation"), dropdown = $(".dropdown");
+    function closeMenu() {
+      nav.classList.remove("open"); dropdown.classList.remove("open");
+      menu.setAttribute("aria-expanded", "false"); $("#courseMenu").setAttribute("aria-expanded", "false");
+    }
+    menu.onclick = () => {
+      const open = nav.classList.toggle("open");
+      menu.setAttribute("aria-expanded", String(open));
+      if (!open) closeMenu();
+    };
+    $("#courseMenu").onclick = () => {
+      const open = dropdown.classList.toggle("open");
+      $("#courseMenu").setAttribute("aria-expanded", String(open));
+    };
+    nav.querySelectorAll("a").forEach(a => a.onclick = closeMenu);
+    document.addEventListener("click", e => {
+      if (!e.target.closest(".nav-wrap")) closeMenu();
+      else if (!dropdown.contains(e.target)) {
+        dropdown.classList.remove("open"); $("#courseMenu").setAttribute("aria-expanded", "false");
+      }
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+
+    const cards = $$(".book-card");
+    // মূল্য HTML-এর বাংলা সংখ্যা থেকে পড়া হয়। 
+    function readPrice(card) {
+      const value = card.querySelector(".price").cloneNode(true);
+      value.querySelector("del")?.remove();
+      return Number(normalize(value.textContent).replace(/[^0-9]/g, ""));
+    }
+    const books = new Map(cards.map(c => [c.dataset.id, {
+      title: c.querySelector("h3").textContent, price: readPrice(c)
+    }]));
+    let filter = "all";
+    function filterBooks() {
+      const query = normalize($("#bookSearch").value);
+      let count = 0;
+      cards.forEach(c => {
+        c.hidden = !((filter === "all" || c.dataset.category === filter) &&
+          normalize(c.textContent + " " + c.dataset.search).includes(query));
+        if (!c.hidden) count++;
+      });
+      $("#resultCount").textContent = bn(count) + "টি বই পাওয়া গেছে";
+      $("#emptyState").hidden = count > 0;
+    }
+    $$("#filters button").forEach(b => b.onclick = () => {
+      filter = b.dataset.filter;
+      $$("#filters button").forEach(x => {
+        x.classList.toggle("selected", x === b); x.setAttribute("aria-pressed", String(x === b));
+      });
+      filterBooks();
+    });
+    $("#bookSearch").addEventListener("input", filterBooks);
+    filterBooks();
+
+    let cart = {};
+    try {
+      const saved = JSON.parse(localStorage.getItem("alok-book-cart") || "{}");
+      Object.entries(saved).forEach(([id,q]) => {
+        if (books.has(id) && Number.isInteger(q) && q > 0 && q <= 99) cart[id] = q;
+      });
+    } catch { /* Storage বন্ধ থাকলেও কার্ট কাজ করবে। */ }
+    function saveCart() {
+      try { localStorage.setItem("alok-book-cart", JSON.stringify(cart)); } catch {}
+    }
+    const drawer = $("#cartModal"), preview = $("#previewModal");
+    function openCart() {
+      if (preview.open) preview.close();
+      closeMenu(); renderCart(); drawer.showModal();
+    }
+    function changeQty(id, delta) {
+      const q = (cart[id] || 0) + delta;
+      if (q <= 0) delete cart[id];
+      else cart[id] = Math.min(99, q);
+      saveCart(); renderCart();
+    }
+    function renderCart() {
+      const list = $("#cartItems"); list.replaceChildren();
+      let subtotal = 0, count = 0;
+      Object.entries(cart).forEach(([id,qty]) => {
+        const book = books.get(id);
+        subtotal += book.price * qty; count += qty;
+        const row = document.createElement("div"); row.className = "cart-item";
+        const title = document.createElement("strong"); title.textContent = book.title;
+        const cost = document.createElement("p"); cost.textContent = money(book.price * qty);
+        const controls = document.createElement("div"); controls.className = "qty-controls";
+        function control(label, action) {
+          const b = document.createElement("button"); b.type = "button"; b.textContent = label; b.onclick = action; controls.append(b);
+        }
+        control("−", () => changeQty(id, -1));
+        const amount = document.createElement("span"); amount.textContent = bn(qty); controls.append(amount);
+        control("+", () => changeQty(id, 1));
+        control("সরান", () => { delete cart[id]; saveCart(); renderCart(); });
+        row.append(title, cost, controls); list.append(row);
+      });
+      if (!count) { const p = document.createElement("p"); p.textContent = "আপনার কার্ট খালি।"; list.append(p); }
+      $("#cartCount").textContent = bn(count);
+      const delivery = count ? DELIVERY : 0;
+      $("#subtotal").textContent = money(subtotal);
+      $("#delivery").textContent = money(delivery);
+      $("#total").textContent = money(subtotal + delivery);
+      $("#submitOrder").disabled = !count;
+      $("#orderStatus").textContent = "";
+      return {subtotal, delivery, total: subtotal + delivery};
+    }
+    $("#cartButton").onclick = openCart;
+    $$("[data-add]").forEach(b => b.onclick = () => {
+      changeQty(b.closest(".book-card").dataset.id, 1); openCart();
+    });
+
+    // প্রতিটি বইয়ের নমুনা পৃষ্ঠা ও সূচিপত্র এখানে বদলান।
+    const samples = {
+      1: [["বীজগণিত", "a² − b² = (a + b)(a − b)। যেমন ৭² − ৩² = ১০ × ৪ = ৪০।"], ["জ্যামিতি", "ত্রিভুজের তিন কোণের যোগফল ১৮০°। দুটি কোণ ৫০° ও ৬০° হলে তৃতীয় কোণ ৭০°।"], ["সম্ভাবনা", "সমান সম্ভাব্য ফলের ক্ষেত্রে সম্ভাবনা হলো অনুকূল ফলের সংখ্যা ভাগ মোট ফলের সংখ্যা।"]],
+      2: [["ভেক্টর", "ভেক্টরের মান ও দিক দুটোই থাকে। লম্বভাবে থাকা ৩ ও ৪ এককের দুটি ভেক্টরের লব্ধির মান ৫ একক।"], ["গতিবিদ্যা", "সমত্বরণে v = u + at। u = ০ এবং a = ২ m/s² হলে ৩ সেকেন্ডে v = ৬ m/s।"], ["তড়িৎ", "ওহমের সূত্র V = IR। ২ Ω রোধে ৩ A প্রবাহ হলে বিভব পার্থক্য ৬ V।"]],
+      3: [["ভগ্নাংশ", "১/২ ও ১/৪ যোগ করতে সমান হর নাও। ২/৪ + ১/৪ = ৩/৪।"], ["পরিমাপ", "আয়তক্ষেত্রের ক্ষেত্রফল দৈর্ঘ্য × প্রস্থ। ৫ মিটার ও ৩ মিটার হলে ক্ষেত্রফল ১৫ বর্গমিটার।"], ["বিজ্ঞান অনুশীলন", "উদ্ভিদ সূর্যালোকের শক্তি ব্যবহার করে সালোকসংশ্লেষণে খাদ্য তৈরি করে।"]],
+      4: [["Parts of speech", "Noun কোনো ব্যক্তি, বস্তু বা ধারণার নাম। 'Rina reads a book' বাক্যে Rina ও book noun।"], ["Tense", "Simple present নিয়মিত কাজ বোঝাতে ব্যবহৃত হয়। যেমন: She reads every day."], ["Writing", "একটি paragraph-এ topic sentence দিয়ে শুরু করো, তারপর সহায়ক তথ্য ও শেষ বাক্য যোগ করো।"]],
+      5: [["সংখ্যা পদ্ধতি", "বাইনারি পদ্ধতিতে ০ ও ১ ব্যবহৃত হয়। বাইনারি ১০১ হলো দশমিক ৫।"], ["লজিক গেট", "AND গেটের সব ইনপুট ১ হলে আউটপুট ১ হয়। অন্য ক্ষেত্রে আউটপুট ০।"], ["প্রোগ্রামিং", "একটি প্রোগ্রামে ক্রম, সিদ্ধান্ত ও পুনরাবৃত্তি ব্যবহার করে সমস্যা সমাধান করা যায়।"]],
+      6: [["বোর্ড প্রশ্ন বিশ্লেষণ", "প্রশ্নের নির্দেশক শব্দ চিহ্নিত করো। 'ব্যাখ্যা করো' বললে ধারণার সঙ্গে কারণও লিখবে।"], ["সৃজনশীল প্রশ্ন", "উদ্দীপকের তথ্যের সঙ্গে পাঠ্যবইয়ের ধারণার সম্পর্ক খুঁজে উত্তর সাজাও।"], ["মডেল টেস্ট", "সময় বেঁধে প্রশ্ন সমাধান করো। শেষে ভুলগুলো দেখে পরের অনুশীলনের তালিকা বানাও।"]],
+      7: [["স্থানীয় মান", "৩৪৫ সংখ্যায় ৩-এর স্থানীয় মান ৩০০, ৪-এর ৪০ এবং ৫-এর ৫।"], ["গুণ ও ভাগ", "৬ × ৪ = ২৪। তাই ২৪ ÷ ৬ = ৪।"], ["ভগ্নাংশ", "একটি পিৎজা চারটি সমান ভাগ করলে প্রতিটি ভাগ ১/৪।"]],
+      8: [["পরমাণুর গঠন", "পারমাণবিক সংখ্যা প্রোটনের সংখ্যা নির্দেশ করে। নিরপেক্ষ পরমাণুতে ইলেকট্রন ও প্রোটনের সংখ্যা সমান।"], ["রাসায়নিক বন্ধন", "আয়নীয় বন্ধনে বিপরীত আধানের আয়নের মধ্যে বৈদ্যুতিক আকর্ষণ কাজ করে।"], ["মডেল টেস্ট", "মোলের অনুশীলনে পদার্থের ভরকে মোলার ভর দিয়ে ভাগ করে মোল সংখ্যা নির্ণয় করো।"]]
+    };
+    let previewId = "", page = 0;
+    function showPage() {
+      const chapters = samples[previewId];
+      $("#pageNumber").textContent = "নমুনা পৃষ্ঠা " + bn(page + 1);
+      $("#sampleHeading").textContent = chapters[page][0];
+      $("#sampleText").textContent = chapters[page][1];
+      $("#prevPage").disabled = page === 0;
+      $("#nextPage").disabled = page === chapters.length - 1;
+    }
+    $$("[data-preview]").forEach(b => b.onclick = () => {
+      previewId = b.closest(".book-card").dataset.id; page = 0;
+      $("#previewTitle").textContent = books.get(previewId).title;
+      $("#chapterList").replaceChildren(...samples[previewId].map(t => {
+        const li = document.createElement("li"); li.textContent = t[0]; return li;
+      }));
+      showPage(); preview.showModal();
+    });
+    $("#prevPage").onclick = () => { if (page > 0) { page--; showPage(); } };
+    $("#nextPage").onclick = () => { if (page < samples[previewId].length - 1) { page++; showPage(); } };
+    $("#previewAdd").onclick = () => { changeQty(previewId, 1); openCart(); };
+
+    $("#checkoutForm").addEventListener("submit", e => {
+      e.preventDefault();
+      if (!Object.keys(cart).length) return;
+      const f = new FormData(e.target);
+      const phone = normalize(String(f.get("phone"))).replace(/\s/g, "");
+      if (!/^01[3-9][0-9]{8}$/.test(phone)) {
+        $("#orderStatus").textContent = "সঠিক ১১ সংখ্যার বাংলাদেশি মোবাইল নম্বর দিন।"; return;
+      }
+      const totals = renderCart();
+      const lines = Object.entries(cart).map(([id,q]) => books.get(id).title + " × " + bn(q) + " = " + money(books.get(id).price*q));
+      const message = ["বইয়ের অর্ডার", ...lines, "ডেলিভারি: " + money(totals.delivery),
+        "মোট: " + money(totals.total), "নাম: " + f.get("name"), "ফোন: " + phone,
+        "জেলা: " + f.get("district"), "ঠিকানা: " + f.get("address")].join("\n");
+      const link = document.createElement("a");
+      link.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(message);
+      link.target = "_blank"; link.rel = "noopener noreferrer"; link.click();
+      $("#orderStatus").textContent = "WhatsApp-এ বার্তাটি পাঠিয়ে দিন। সাপোর্ট অর্ডার নিশ্চিত করবে।";
+    });
+    $("#loginButton").onclick = () => { closeMenu(); $("#loginModal").showModal(); };
+    $("#supportLink").href = "https://wa.me/" + WHATSAPP;
+    $$("[data-close]").forEach(b => b.onclick = () => b.closest("dialog").close());
+    $$("dialog").forEach(d => d.addEventListener("click", e => {
+      if (e.target !== d) return;
+      const r = d.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close();
+    }));
+    $$(".faq details").forEach(d => d.addEventListener("toggle", () => {
+      if (d.open) $$(".faq details").forEach(other => { if (other !== d) other.open = false; });
+    }));
+    renderCart();
+    if (!reduced && "IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add("visible"); observer.unobserve(e.target); }
+      }), {threshold: .08});
+      $$(".book-card, .section-head").forEach((el,i) => {
+        el.style.setProperty("--delay", (i % 4)*55 + "ms");
+        el.classList.add("reveal"); observer.observe(el);
+      });
+    }
+  </script>
+</body>
+</html>

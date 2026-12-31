@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1120">
+  <title>যোগাযোগ | আলোক একাডেমি</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <div class="preloader" id="loader" aria-hidden="true">
+    <div class="intro-brand">
+      <!--   logo  -->
+      <img class="intro-logo" src="logo.png" alt="">
+      <div class="intro-track"><div class="intro-progress"></div></div>
+    </div>
+  </div>
+  <!-- Reusable line icons -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19 19 0 0 1-8.3-3 19 19 0 0 1-5.9-5.9 19 19 0 0 1-3-8.4A2 2 0 0 1 4.6 2.4h3a2 2 0 0 1 2 1.7l.4 2.8a2 2 0 0 1-.6 1.7L8 10a15 15 0 0 0 6 6l1.4-1.4a2 2 0 0 1 1.7-.6l2.8.4a2 2 0 0 1 2.1 2.5z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.5-4.7A9 9 0 1 1 21 11.5z"/><path d="M8 11h8"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-social" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="5" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8 11 7-4M8 13l7 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="BE BOLD Men's Clothing" width="172" height="56">
+      </a>
+      <button class="hamburger" id="menuToggle" type="button" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="navigation">☰</button>
+      <nav class="navigation" id="navigation" aria-label="প্রধান নেভিগেশন">
+        <a href="index.html">হোম</a>
+        <div class="dropdown">
+          <button id="courseMenu" type="button" aria-expanded="false" aria-controls="courseLinks">কোর্সসমূহ ▾</button>
+          <div class="dropdown-list" id="courseLinks">
+            <a href="courses_5_8.html">ক্লাস ৫–৮</a>
+            <a href="courses.9_10.html">এসএসসি ৯–১০</a>
+            <a href="courses_11_12.html">এইচএসসি ১১–১২</a>
+          </div>
+        </div>
+        <a href="free_courses.html">ফ্রি কোর্স</a>
+        <a href="book_store.html">বুক স্টোর</a>
+        <a href="routine_blog.html">রুটিন ও ব্লগ</a>
+        <a class="active" href="contact.html" aria-current="page">যোগাযোগ</a>
+      </nav>
+      <button class="btn primary nav-cta" id="loginButton" type="button">লগইন / ভর্তি হোন</button>
+    </div>
+  </header>
+  <main>
+    <section class="contact-hero">
+      <div class="orb orb-one" aria-hidden="true"></div><div class="orb orb-two" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <nav class="breadcrumb" aria-label="ব্রেডক্রাম্ব"><a href="index.html">হোম</a><span>›</span><span aria-current="page">যোগাযোগ</span></nav>
+        <span class="badge"><i></i><span id="liveStatus">সাপোর্ট সময় · সকাল ১০টা – রাত ১০টা</span></span>
+        <h1>যেকোনো প্রশ্ন বা সহায়তায় <em>আমরা আছি তোমার পাশে</em></h1>
+        <p>কোর্সে ভর্তি, পেমেন্ট সমস্যা, বই অর্ডার কিংবা পড়াশোনার যেকোনো পরামর্শের জন্য সরাসরি আমাদের সাথে যোগাযোগ করো।</p>
+        <a class="btn primary" href="#message">বার্তা লিখুন ↓</a>
+      </div>
+    </section>
+    <section class="section container" id="channels">
+      <div class="section-head"><span class="eyebrow">যোগাযোগের মাধ্যম</span><h2>সরাসরি যোগাযোগের মাধ্যম</h2><p>আপনার সুবিধামতো মাধ্যম বেছে নিন।</p></div>
+      <div class="info-grid">
+        <article class="panel info-card motion-card">
+          <span class="icon-box"><svg class="icon"><use href="#i-phone"/></svg></span>
+          <h3>হেল্পলাইন কল</h3><p>০১৭১০-৭৪০৪৪৭</p><p>সকাল ১০টা – রাত ১০টা</p>
+          <a class="btn outline" href="tel:+8801710740447">কল করুন ↗</a>
+        </article>
+        <article class="panel info-card motion-card">
+          <span class="icon-box green-icon"><svg class="icon"><use href="#i-chat"/></svg></span>
+          <h3>হোয়াটসঅ্যাপ সাপোর্ট</h3><p>WhatsApp মেসেজ পাঠান</p><p>সাপোর্ট সময়ে বার্তা দিন</p>
+          <a class="btn outline" href="https://wa.me/8801626360806" target="_blank" rel="noopener noreferrer">মেসেজ পাঠান ↗</a>
+        </article>
+        <article class="panel info-card motion-card">
+          <span class="icon-box"><svg class="icon"><use href="#i-mail"/></svg></span>
+          <h3>ইমেইল সাপোর্ট</h3><p>support@alokacademy.com</p><p>২৪ ঘণ্টার মধ্যে উত্তর দেওয়ার চেষ্টা করি</p>
+          <a class="btn outline" href="mailto:support@alokacademy.com">ইমেইল করুন ↗</a>
+        </article>
+        <article class="panel info-card motion-card">
+          <span class="icon-box"><svg class="icon"><use href="#i-pin"/></svg></span>
+          <h3>যোগাযোগের ঠিকানা</h3><p>চন্দুরা, গাজীপুর, বাংলাদেশ</p><p>আসার আগে যোগাযোগ করুন</p>
+          <a class="btn outline" href="https://www.google.com/maps/search/?api=1&amp;query=Chandura+Gazipur+Bangladesh" target="_blank" rel="noopener noreferrer">এলাকার মানচিত্র দেখুন ↗</a>
+        </article>
+      </div>
+    </section>
+    <section class="section tinted" id="message">
+      <div class="container split">
+        <div class="panel form-panel reveal-left">
+          <span class="eyebrow">আমাদের লিখুন</span><h2>একটি বার্তা পাঠান</h2>
+          <p>বিষয়টি জানালে সাপোর্ট টিমকে সাহায্য করতে পারবেন।</p>
+          <form id="contactForm">
+            <label class="field"><span>আপনার নাম</span><input name="name" required maxlength="80" autocomplete="name" placeholder="আপনার নাম"></label>
+            <label class="field"><span>মোবাইল নম্বর</span><input name="phone" type="tel" required autocomplete="tel" placeholder="01XXXXXXXXX"></label>
+            <label class="field"><span>বিষয় নির্বাচন করুন</span>
+              <select name="category" required>
+                <option value="">একটি বিষয় বেছে নিন</option>
+                <option>কোর্স ভর্তি সংক্রান্ত</option>
+                <option>পেমেন্ট ও বিকাশ/নগদ সমস্যা</option>
+                <option>বুক স্টোর ও ডেলিভারি</option>
+                <option>টেকনিক্যাল সাপোর্ট</option>
+                <option>অন্যান্য</option>
+              </select>
+            </label>
+            <label class="field"><span>আপনার বার্তা</span><textarea name="message" rows="5" required minlength="10" maxlength="2000" placeholder="আপনার বার্তা লিখুন..."></textarea></label>
+            <p id="formError" role="alert"></p>
+            <button class="btn primary submit-btn" type="submit">বার্তা পাঠান →</button>
+          </form>
+        </div>
+        <aside class="panel support-panel reveal-right">
+          <!--  IMAGE here : সাপোর্ট টিম-->
+          <img class="team-image" src="https://placehold.co/800x440/151F32/38BDF8?text=Support+Team" alt="আলোক একাডেমির সাপোর্ট টিম" width="800" height="440" loading="lazy">
+          <div class="support-copy"><span class="badge"><i></i> সাপোর্ট সময় · সকাল ১০টা – রাত ১০টা</span>
+            <h2>আমাদের সাপোর্ট টিম</h2><p>ভর্তি ও অর্ডারের তথ্যসহ আপনার প্রশ্ন পাঠান। ব্যক্তিগত পাসওয়ার্ড বা পেমেন্ট পিন পাঠাবেন না।</p>
+          </div>
+          <!--  MAP HERE: চন্দুরা, গাজীপুর এলাকার মানচিত্র -->
+          <iframe class="map" title="চন্দুরা, গাজীপুর এলাকার মানচিত্র" src="https://maps.google.com/maps?q=Chandura%20Gazipur%20Bangladesh&amp;z=12&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </aside>
+      </div>
+    </section>
+    <section class="section container" id="social">
+      <div class="section-head"><span class="eyebrow">কমিউনিটি</span><h2>আমাদের সঙ্গে যুক্ত হোন</h2><p>ক্লাসের খবর ও পড়াশোনার আপডেটের জন্য চ্যানেলগুলো দেখুন।</p></div>
+      <div class="info-grid social-grid">
+        <article class="panel social-card motion-card"><span class="icon-box"><svg class="icon"><use href="#i-social"/></svg></span><h3>Facebook Page</h3><p>নতুন ক্লাস ও ঘোষণা।</p><a class="btn outline" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">যুক্ত হোন ↗</a></article>
+        <article class="panel social-card motion-card"><span class="icon-box"><svg class="icon"><use href="#i-chat"/></svg></span><h3>Facebook Student Group</h3><p>শিক্ষার্থীদের আলোচনা।</p><a class="btn outline" href="https://www.facebook.com/groups/" target="_blank" rel="noopener noreferrer">যুক্ত হোন ↗</a></article>
+        <article class="panel social-card motion-card"><span class="icon-box"><svg class="icon"><use href="#i-social"/></svg></span><h3>YouTube Channel</h3><p>ফ্রি ভিডিও ক্লাস।</p><a class="btn outline" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">যুক্ত হোন ↗</a></article>
+        <article class="panel social-card motion-card"><span class="icon-box"><svg class="icon"><use href="#i-chat"/></svg></span><h3>Telegram Channel</h3><p>রুটিন ও আপডেট।</p><a class="btn outline" href="https://t.me/" target="_blank" rel="noopener noreferrer">যুক্ত হোন ↗</a></article>
+      </div>
+    </section>
+    <section class="section tinted" id="faq">
+      <div class="container narrow">
+        <div class="section-head"><span class="eyebrow">দ্রুত সহায়তা</span><h2>যোগাযোগের আগে জেনে নিন</h2></div>
+        <div class="faq">
+          <details><summary>সাপোর্ট কখন পাওয়া যাবে?</summary><p>বাংলাদেশ সময় সকাল ১০টা থেকে রাত ১০টার মধ্যে হেল্পলাইনে যোগাযোগ করুন।</p></details>
+          <details><summary>ভর্তির তথ্য কীভাবে জানব?</summary><p>কোর্সের নাম ও আপনার শ্রেণি উল্লেখ করে WhatsApp বা ইমেইলে বার্তা পাঠান।</p></details>
+          <details><summary>পেমেন্ট সমস্যা হলে কী জানাব?</summary><p>লেনদেনের সময়, পরিমাণ ও সমস্যার বিবরণ দিন। পিন বা OTP শেয়ার করবেন না।</p></details>
+          <details><summary>বইয়ের অর্ডার সম্পর্কে জানতে কী করব?</summary><p>অর্ডার নম্বর থাকলে সেটি ও বইয়ের নাম জানিয়ে বুক স্টোর সাপোর্টে যোগাযোগ করুন।</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html">
+        <img src="logo.png" alt="BE BOLD Men's Clothing" width="172" height="56">
+      </a><p>নিজের গতিতে শেখার অনলাইন প্ল্যাটফর্ম।</p></div>
+      <div><h3>দ্রুত লিংক</h3><a href="index.html">হোম</a><a href="#">কোর্সসমূহ</a><a href="free_courses.html">ফ্রি ক্লাস</a><a href="routine_blog.html">রুটিন ও ব্লগ</a></div>
+      <div><h3>শেখার রিসোর্স</h3><a href="book_store.html">বুক স্টোর</a><a href="book_store.html">শিক্ষকরা</a><a href="#">সাধারণ জিজ্ঞাসা</a></div>
+      <div><h3>যোগাযোগ</h3><a href="tel:+8801710740447">০১৭১০৭৪০৪৪৭</a><a href="mailto:support@alokacademy.com">support@alokacademy.com</a><p>সকাল ১০টা – রাত ১০টা</p></div>
+    </div>
+    <div class="container footer-extra">
+      <div><h3>অ্যাপ ডাউনলোড</h3>
+        <!--  আসল অ্যাপ ব্যাজ ও লিংক -->
+        <a href="#"><img src="https://placehold.co/150x46/151F32/F8FAFC?text=Google+Play" alt="Google Play" loading="lazy"></a>
+        <a href="#"><img src="https://placehold.co/150x46/151F32/F8FAFC?text=App+Store" alt="App Store" loading="lazy"></a>
+      </div>
+      <div><h3>পেমেন্ট পদ্ধতি</h3>
+        <!-- IMAGE HERE: পেমেন্ট আইকন -->
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=bKash" alt="বিকাশ" height="38" loading="lazy">
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=Nagad" alt="নগদ" height="38" loading="lazy">
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=Rocket" alt="রকেট" height="38" loading="lazy">
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> আলোক একাডেমি · সর্বস্বত্ব সংরক্ষিত</div>
+  </footer>
+  <dialog class="modal" id="successModal" aria-labelledby="successTitle">
+    <div class="success-mark"><svg class="icon"><use href="#i-check"/></svg></div>
+    <h2 id="successTitle">বার্তা প্রস্তুত হয়েছে</h2>
+    <p>নিচের মাধ্যমে বার্তাটি পাঠান। পাঠানো শেষ করতে আপনার ইমেইল বা WhatsApp অ্যাপে Send চাপুন।</p>
+    <div class="modal-actions"><a class="btn primary" id="emailSend" href="mailto:support@alokacademy.com">ইমেইলে পাঠান</a>
+      <a class="btn outline" id="whatsappSend" href="https://wa.me/8801626360806" target="_blank" rel="noopener noreferrer">WhatsApp-এ পাঠান</a>
+      <button class="btn outline" type="button" data-close>বন্ধ করুন</button></div>
+  </dialog>
+  <dialog class="modal" id="loginModal" aria-labelledby="loginTitle">
+    <h2 id="loginTitle">লগইন / ভর্তি সহায়তা</h2>
+    <p>অ্যাকাউন্ট বা ভর্তি সম্পর্কে জানতে সাপোর্টে যোগাযোগ করুন।</p>
+    <div class="modal-actions"><a class="btn primary" href="#message" data-close>বার্তা লিখুন</a><button class="btn outline" type="button" data-close>বন্ধ করুন</button></div>
+  </dialog>
+  <script>
+    const $ = s => document.querySelector(s);
+    const $$ = s => [...document.querySelectorAll(s)];
+
+    const SUPPORT_EMAIL = "support@alokacademy.com";
+    const SUPPORT_WHATSAPP = "8801626360806";
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) $("#loader").remove();
+    else setTimeout(() => $("#loader")?.classList.add("done"), 1100);
+    $("#year").textContent = new Date().getFullYear().toLocaleString("bn-BD",{useGrouping:false});
+    const menu = $("#menuToggle"), nav = $("#navigation"), dropdown = $(".dropdown");
+    function closeMenu() {
+      nav.classList.remove("open"); dropdown.classList.remove("open");
+      menu.setAttribute("aria-expanded","false"); $("#courseMenu").setAttribute("aria-expanded","false");
+    }
+    menu.onclick = () => {
+      const open = nav.classList.toggle("open"); menu.setAttribute("aria-expanded",String(open));
+      if (!open) closeMenu();
+    };
+    $("#courseMenu").onclick = () => {
+      const open = dropdown.classList.toggle("open"); $("#courseMenu").setAttribute("aria-expanded",String(open));
+    };
+    nav.querySelectorAll("a").forEach(a => a.onclick = closeMenu);
+    document.addEventListener("click", e => {
+      if (!e.target.closest(".nav-wrap")) closeMenu();
+      else if (!dropdown.contains(e.target)) { dropdown.classList.remove("open"); $("#courseMenu").setAttribute("aria-expanded","false"); }
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+    $("#loginButton").onclick = () => { closeMenu(); $("#loginModal").showModal(); };
+    $$("[data-close]").forEach(b => b.onclick = () => b.closest("dialog").close());
+    // বাংলাদেশ সময় অনুযায়ী সাপোর্ট ব্যাজ।
+    const hour = Number(new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Dhaka",hour:"2-digit",hourCycle:"h23"}).format(new Date()));
+    $("#liveStatus").textContent = (hour >= 10 && hour < 22 ? "সাপোর্ট সময় চলছে" : "সাপোর্ট সময়ের বাইরে") + " · সকাল ১০টা – রাত ১০টা";
+    $("#formError").textContent = "";
+    $("#contactForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const phone = String(f.get("phone")).replace(/[০-৯]/g,n=>String("০১২৩৪৫৬৭৮৯".indexOf(n))).replace(/[\s-]/g,"");
+      if (!/^01[3-9][0-9]{8}$/.test(phone)) {
+        $("#formError").textContent = "সঠিক ১১ সংখ্যার মোবাইল নম্বর দিন।"; return;
+      }
+      if (!String(f.get("name")).trim() || String(f.get("message")).trim().length < 10) {
+        $("#formError").textContent = "নাম এবং অন্তত ১০ অক্ষরের বার্তা লিখুন।"; return;
+      }
+      $("#formError").textContent = "";
+      const message = ["নাম: "+f.get("name"),"ফোন: "+phone,"বিষয়: "+f.get("category"),"বার্তা: "+f.get("message")].join("\n");
+      $("#emailSend").href = "mailto:"+SUPPORT_EMAIL+"?subject="+encodeURIComponent(String(f.get("category")))+"&body="+encodeURIComponent(message);
+      $("#whatsappSend").href = "https://wa.me/"+SUPPORT_WHATSAPP+"?text="+encodeURIComponent(message);
+      $("#successModal").showModal();
+    });
+    $$(".faq details").forEach(d => d.addEventListener("toggle", () => {
+      if (d.open) $$(".faq details").forEach(other => { if (other !== d) other.open = false; });
+    }));
+    if (!reduced && "IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add("visible"); observer.unobserve(e.target); }
+      }),{threshold:.08});
+      $$(".motion-card, .section-head, .reveal-left, .reveal-right").forEach((el,i) => {
+        el.style.setProperty("--delay",(i%4)*65+"ms");
+        el.classList.add("reveal"); observer.observe(el);
+      });
+    }
+  </script>
+</body>
+</html>

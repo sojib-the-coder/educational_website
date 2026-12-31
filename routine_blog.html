@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1120">
+  <title>রুটিন ও ব্লগ | আলোক একাডেমি</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="routine_blog.css">
+</head>
+<body>
+  <div class="preloader" id="loader" aria-hidden="true"><img class="intro-logo" src="logo.png" alt="" width="172" height="56"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <!--  LOGO  HERE -->
+        <img src="logo.png" alt="প্রতিষ্ঠানের লোগো" width="172" height="56">
+      </a>
+      <button class="hamburger" id="menuToggle" type="button" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="navigation">☰</button>
+      <nav class="navigation" id="navigation" aria-label="প্রধান নেভিগেশন">
+        <a href="index.html">হোম</a>
+        <div class="dropdown">
+          <button id="courseMenu" type="button" aria-expanded="false" aria-controls="courseLinks">কোর্সসমূহ ▾</button>
+          <div class="dropdown-list" id="courseLinks">
+            <a href="courses_5_8.html">ক্লাস ৫–৮</a>
+            <a href="courses.9_10.html">এসএসসি ৯–১০</a>
+            <a href="courses_11_12.html">এইচএসসি ১১–১২</a>
+          </div>
+        </div>
+        <a href="free_courses.html">ফ্রি কোর্স</a>
+        <a href="book_store.html">বুক স্টোর</a>
+        <a class="active" href="routine_blog.html" aria-current="page">রুটিন ও ব্লগ</a>
+        <a href="contact.html">যোগাযোগ</a>
+      </nav>
+      <button class="btn primary nav-cta" id="loginButton" type="button">লগইন / ভর্তি হোন</button>
+    </div>
+  </header>
+  <main>
+    <section class="routine-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="ব্রেডক্রাম্ব"><a href="index.html">হোম</a><span>›</span><span aria-current="page">রুটিন ও ব্লগ</span></nav>
+        <span class="badge"><i></i> সাপ্তাহিক রুটিন ও পড়াশোনার টিপস</span>
+        <h1>সাপ্তাহিক লাইভ ক্লাস রুটিন ও <em>স্টাডি ব্লগ</em></h1>
+        <p>ক্লাস ৫ থেকে ১২ পর্যন্ত সব ব্যাচের লাইভ ক্লাসের সময়সূচি এবং বোর্ড পরীক্ষায় A+ পাওয়ার প্রস্তুতির গাইডলাইন।</p>
+      </div>
+    </section>
+    <section class="section container" id="routine">
+      <div class="section-head">
+        <span class="eyebrow">ক্লাস ক্যালেন্ডার</span>
+        <h2>সাপ্তাহিক লাইভ ক্লাস রুটিন</h2>
+        <p>শ্রেণি বেছে নিয়ে সপ্তাহের ক্লাসের সময় দেখে নাও। সব সময় বাংলাদেশ সময় অনুযায়ী।</p>
+      </div>
+      <div class="panel routine-panel">
+        <div class="filters" id="routineFilters" aria-label="রুটিনের শ্রেণি">
+          <button type="button" class="selected" data-level="junior" aria-pressed="true">ক্লাস ৫–৮</button>
+          <button type="button" data-level="ssc" aria-pressed="false">এসএসসি (৯–১০)</button>
+          <button type="button" data-level="hsc" aria-pressed="false">এইচএসসি (১১–১২)</button>
+        </div>
+        <div class="routine-toolbar">
+          <strong id="weekLabel"></strong>
+          <button class="btn outline" id="downloadRoutine" type="button">রুটিন ডাউনলোড করুন (PDF)</button>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="সাপ্তাহিক রুটিন টেবিল">
+          <table>
+            <thead><tr><th>বার</th><th>সময়</th><th>বিষয় ও টপিক</th><th>মেন্টর</th><th>ধরন</th></tr></thead>
+            <tbody id="routineRows"></tbody>
+          </table>
+        </div>
+        <p class="note">এটি নমুনা রুটিন। প্রকাশের আগে ব্যাচের আসল সময় ও মেন্টরের নাম বসান।</p>
+      </div>
+    </section>
+    <section class="section tinted" id="exam">
+      <div class="container">
+        <article class="panel exam-banner">
+          <div>
+            <span class="badge"><i></i> আসন্ন মডেল টেস্ট</span>
+            <h2>সাপ্তাহিক প্রস্তুতি পরীক্ষা</h2>
+            <p id="examDate"></p>
+            <p>গণিত, ইংরেজি ও বিজ্ঞান বিভাগের নির্বাচিত অধ্যায় থেকে অনুশীলন।</p>
+          </div>
+          <button class="btn primary" id="syllabusButton" type="button">সিলেবাস দেখুন</button>
+        </article>
+      </div>
+    </section>
+    <section class="section container" id="blog">
+      <div class="section-head">
+        <span class="eyebrow">স্টাডি ব্লগ</span>
+        <h2>পড়াশোনার টিপস ও গাইডলাইন ব্লগ</h2>
+        <p>ছোট ছোট অভ্যাসে গুছিয়ে নাও পড়াশোনা ও পরীক্ষার প্রস্তুতি।</p>
+      </div>
+      <div class="filter-panel">
+        <div class="filters" id="blogFilters" aria-label="আর্টিকেলের বিভাগ">
+          <button class="selected" type="button" data-filter="all" aria-pressed="true">সব আর্টিকেল</button>
+          <button type="button" data-filter="exam" aria-pressed="false">পরীক্ষার প্রস্তুতি</button>
+          <button type="button" data-filter="study" aria-pressed="false">পড়াশোনার কৌশল</button>
+          <button type="button" data-filter="career" aria-pressed="false">ক্যারিয়ার ও স্কিল</button>
+        </div>
+        <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="blogSearch" placeholder="আর্টিকেল খুঁজুন..." aria-label="আর্টিকেল খুঁজুন"></label>
+      </div>
+      <p class="result-count" id="resultCount" role="status" aria-live="polite"></p>
+      <div class="blog-grid">
+        <article class="panel blog-card" data-category="exam" data-article="article1">
+          <!--  পরীক্ষার প্রস্তুতি -->
+          <img src="routin_images/WhatsApp Image 2026-12-30 at 2.49.56 PM (1).jpeg" alt="পরীক্ষার প্রস্তুতির পরিকল্পনা" width="640" height="360" loading="lazy">
+          <div class="card-body"><div class="tags"><span>পরীক্ষার প্রস্তুতি</span><small>৫ মিনিট পাঠ</small></div>
+            <h3>পরীক্ষার আগের ৩০ দিনের প্রস্তুতি</h3><p>অধ্যায় ভাগ করে কীভাবে একটি বাস্তবসম্মত রুটিন বানাবে।</p>
+            <button class="btn outline" data-read type="button">বিস্তারিত পড়ুন</button></div>
+        </article>
+        <article class="panel blog-card" data-category="study" data-article="article2">
+          <!--  নোট নেওয়ার কৌশল -->
+          <img src="routin_images/WhatsApp Image 2026-12-30 at 2.49.56 PM (2).jpeg" alt="নোট নেওয়ার কৌশল" width="640" height="360" loading="lazy">
+          <div class="card-body"><div class="tags"><span>পড়াশোনার কৌশল</span><small>৪ মিনিট পাঠ</small></div>
+            <h3>সহজে মনে রাখার জন্য নোট নাও যেভাবে</h3><p>নিজের ভাষায় সংক্ষিপ্ত নোট আর পুনরাবৃত্তির সহজ নিয়ম।</p>
+            <button class="btn outline" data-read type="button">বিস্তারিত পড়ুন</button></div>
+        </article>
+        <article class="panel blog-card" data-category="exam" data-article="article3">
+          <!--  মডেল টেস্ট -->
+          <img src="routin_images/WhatsApp Image 2026-12-30 at 2.49.56 PM.jpeg" alt="মডেল টেস্ট অনুশীলন" width="640" height="360" loading="lazy">
+          <div class="card-body"><div class="tags"><span>পরীক্ষার প্রস্তুতি</span><small>৪ মিনিট পাঠ</small></div>
+            <h3>মডেল টেস্টে সময় ব্যবস্থাপনা</h3><p>সময় ধরে প্রশ্ন সমাধান আর ভুল বিশ্লেষণের পদ্ধতি।</p>
+            <button class="btn outline" data-read type="button">বিস্তারিত পড়ুন</button></div>
+        </article>
+        <article class="panel blog-card" data-category="study" data-article="article4">
+          <!--  মনোযোগ দিয়ে পড়া -->
+          <img src="routin_images/WhatsApp Image 2026-12-30 at 2.49.57 PM (1).jpeg" alt="মনোযোগ দিয়ে পড়াশোনা" width="640" height="360" loading="lazy">
+          <div class="card-body"><div class="tags"><span>পড়াশোনার কৌশল</span><small>৩ মিনিট পাঠ</small></div>
+            <h3>মনোযোগ বাড়াতে ছোট পড়ার সেশন</h3><p>পড়ার সময় বিরতি ও লক্ষ্য ঠিক করে এগিয়ে চলো।</p>
+            <button class="btn outline" data-read type="button">বিস্তারিত পড়ুন</button></div>
+        </article>
+        <article class="panel blog-card" data-category="career" data-article="article5">
+          <!--  ডিজিটাল দক্ষতা -->
+          <img src="routin_images/WhatsApp Image 2026-12-30 at 2.49.57 PM (2).jpeg" alt="ডিজিটাল দক্ষতা" width="640" height="360" loading="lazy">
+          <div class="card-body"><div class="tags"><span>ক্যারিয়ার ও স্কিল</span><small>৫ মিনিট পাঠ</small></div>
+            <h3>শিক্ষার্থীদের জন্য ডিজিটাল দক্ষতা</h3><p>ডকুমেন্ট, স্প্রেডশিট আর তথ্য খোঁজার মৌলিক অনুশীলন।</p>
+            <button class="btn outline" data-read type="button">বিস্তারিত পড়ুন</button></div>
+        </article>
+        <article class="panel blog-card" data-category="career" data-article="article6">
+          <!-- ক্যারিয়ার পরিকল্পনা -->
+          <img src="routin_images/WhatsApp Image 2026-12-30 at 2.49.57 PM.jpeg" alt="ক্যারিয়ার পরিকল্পনা" width="640" height="360" loading="lazy">
+          <div class="card-body"><div class="tags"><span>ক্যারিয়ার ও স্কিল</span><small>৪ মিনিট পাঠ</small></div>
+            <h3>নিজের আগ্রহ বুঝে ক্যারিয়ার ভাবনা</h3><p>বিষয় নির্বাচন ও দক্ষতা গঠনের জন্য কয়েকটি প্রশ্ন।</p>
+            <button class="btn outline" data-read type="button">বিস্তারিত পড়ুন</button></div>
+        </article>
+      </div>
+      <p id="emptyState" class="empty" hidden>কোনো আর্টিকেল পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।</p>
+    </section>
+    <section class="section tinted">
+      <div class="container">
+        <div class="panel reminder">
+          <div><span class="eyebrow">সাপ্তাহিক রিমাইন্ডার</span><h2>রুটিনের খবর পেতে চাও?</h2>
+            <p>মোবাইল নম্বর বা ইমেইল দিয়ে সাপ্তাহিক রুটিন ও পরীক্ষার খবরের অনুরোধ পাঠাও।</p></div>
+          <form id="reminderForm">
+            <label for="contactValue">মোবাইল বা ইমেইল</label>
+            <input id="contactValue" required maxlength="120" placeholder="01XXXXXXXXX অথবা email">
+            <button class="btn primary" type="submit">রিমাইন্ডারের অনুরোধ পাঠান</button>
+            <p id="reminderStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html">
+        <!--  LOGO  HERE -->
+        <img src="logo.png" alt="প্রতিষ্ঠানের লোগো" width="172" height="56">
+      </a><p>নিজের গতিতে শেখার অনলাইন প্ল্যাটফর্ম।</p></div>
+      <div><h3>দ্রুত লিংক</h3><a href="index.html">হোম</a><a href="index.html#courses">কোর্সসমূহ</a><a href="free_courses.html">ফ্রি ক্লাস</a><a href="#routine">সাপ্তাহিক রুটিন</a></div>
+      <div><h3>শেখার রিসোর্স</h3><a href="book_store.html">বুক স্টোর</a><a href="routine_blog.html">স্টাডি ব্লগ</a><a href="#exam">পরীক্ষার নোটিশ</a></div>
+      <div><h3>যোগাযোগ</h3><a href="tel:+8801710740447">০১৭১০৭৪০৪৪৭</a><a href="mailto:hello@example.com">hello@example.com</a><p>সকাল ১০টা – রাত ১০টা</p></div>
+    </div>
+    <div class="container footer-extra">
+      <div><h3>অ্যাপ ডাউনলোড</h3>
+        <!--  অ্যাপ  লিংক -->
+        <a href="#"><img src="https://placehold.co/150x46/151F32/F8FAFC?text=Google+Play" alt="Google Play" loading="lazy"></a>
+        <a href="#"><img src="https://placehold.co/150x46/151F32/F8FAFC?text=App+Store" alt="App Store" loading="lazy"></a>
+      </div>
+      <div><h3>পেমেন্ট পদ্ধতি</h3>
+        <!--  পেমেন্ট আইকন -->
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=bKash" alt="বিকাশ" height="38" loading="lazy">
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=Nagad" alt="নগদ" height="38" loading="lazy">
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=Rocket" alt="রকেট" height="38" loading="lazy">
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> আলোক একাডেমি · সর্বস্বত্ব সংরক্ষিত</div>
+  </footer>
+  <dialog class="modal" id="pdfModal" aria-labelledby="pdfTitle">
+    <div class="modal-head"><h2 id="pdfTitle">রুটিন PDF সেভ করুন</h2><button type="button" data-close aria-label="বন্ধ করুন">×</button></div>
+    <p>প্রিন্ট উইন্ডোতে “Save as PDF” বেছে নিন। বর্তমানে নির্বাচিত শ্রেণির রুটিন সেভ হবে।</p>
+    <button class="btn primary" id="printButton" type="button">প্রিন্ট / PDF সেভ করুন</button>
+  </dialog>
+  <dialog class="modal" id="syllabusModal" aria-labelledby="syllabusTitle">
+    <div class="modal-head"><h2 id="syllabusTitle">মডেল টেস্টের সিলেবাস</h2><button type="button" data-close aria-label="বন্ধ করুন">×</button></div>
+    <p>নমুনা পরীক্ষার প্রস্তুতি</p>
+    <ul><li>গণিত · বীজগণিত ও জ্যামিতি</li><li>ইংরেজি · Tense ও sentence correction</li><li>বিজ্ঞান · পদার্থ ও শক্তির মৌলিক ধারণা</li></ul>
+  </dialog>
+  <dialog class="modal reader" id="readerModal" aria-labelledby="readerTitle">
+    <div class="modal-head"><h2 id="readerTitle">আর্টিকেল</h2><button type="button" data-close aria-label="বন্ধ করুন">×</button></div>
+    <div id="readerBody"></div>
+  </dialog>
+  <dialog class="modal" id="loginModal" aria-labelledby="loginTitle">
+    <div class="modal-head"><h2 id="loginTitle">লগইন / ভর্তি সহায়তা</h2><button type="button" data-close aria-label="বন্ধ করুন">×</button></div>
+    <p>অ্যাকাউন্ট বা ভর্তি সম্পর্কে জানতে সাপোর্টে যোগাযোগ করুন।</p>
+    <a class="btn primary" id="supportLink" href="https://wa.me/8801626360806" target="_blank" rel="noopener noreferrer">WhatsApp-এ যোগাযোগ করুন</a>
+  </dialog>
+  <!-- আর্টিকেলের পূর্ণ লেখা এখানে । -->
+  <template id="article1">
+    <p>প্রথম সপ্তাহে সিলেবাসের তালিকা বানাও। কোন অধ্যায়ে বেশি অনুশীলন দরকার তা চিহ্নিত করে প্রতিদিনের জন্য ছোট লক্ষ্য ঠিক করো।</p>
+    <h3>প্রথম দশ দিন</h3><p>প্রতিদিন দুটি বিষয় বেছে নাও। সকালে কঠিন ধারণা বোঝার চেষ্টা করো, বিকেলে সেই ধারণার ওপর কয়েকটি প্রশ্ন সমাধান করো। পড়া শেষে বই বন্ধ করে মূল কথাগুলো লিখে রাখো।</p>
+    <h3>শেষ দুই সপ্তাহ</h3><p>আগের প্রশ্ন সময় ধরে সমাধান করো। ভুলগুলো আলাদা খাতায় লিখে রাখো এবং দুই দিন পর আবার চেষ্টা করো। পরীক্ষার আগের দিন নতুন অধ্যায় শুরু করার বদলে পরিচিত নোট দেখো।</p>
+    <p>প্রতি সপ্তাহের শেষে পরিকল্পনা মিলিয়ে দেখো। কোনো কাজ বাকি থাকলে পরের সপ্তাহে তার জন্য সময় রাখো। ঘুম ও বিশ্রামের সময়ও রুটিনে রাখবে।</p>
+  </template>
+  <template id="article2">
+    <p>ক্লাস শেষে বই বন্ধ করে নিজের ভাষায় মূল ধারণা লেখো। প্রতিটি নোটে একটি সংজ্ঞা, একটি উদাহরণ ও একটি প্রশ্ন রাখলে পরে ঝালাই করা সহজ হয়।</p>
+    <h3>পুনরাবৃত্তি</h3><p>পরদিন নোট না দেখে প্রশ্নের উত্তর দেওয়ার চেষ্টা করো। তারপর নোট মিলিয়ে যা বাদ পড়েছে যোগ করো।</p>
+    <h3>একটি নমুনা</h3><p>ভগ্নাংশের নোটে প্রথমে লব ও হরের অর্থ লেখো। এরপর ১/২ ও ১/৪ যোগ করার উদাহরণ রাখো। পাশে প্রশ্ন লেখো, হর আলাদা হলে প্রথম কাজ কী?</p>
+    <p>এক সপ্তাহ পর প্রশ্নটি আবার সমাধান করো। উত্তর দিতে না পারলে মূল ধারণায় ফিরে যাও। এভাবে নোট পড়ার পাশাপাশি নিজেকে যাচাই করা যায়।</p>
+  </template>
+  <template id="article3">
+    <p>প্রশ্নপত্র পেয়ে আগে নম্বর ও নির্দেশনা দেখো। প্রতিটি অংশের জন্য সময় ভাগ করে সহজ প্রশ্ন থেকে শুরু করতে পারো। শেষে উত্তর যাচাইয়ের সময় রাখো।</p>
+    <h3>ভুল থেকে শেখা</h3><p>ভুলটি ধারণার অভাবে হয়েছে, নাকি সময়ের চাপে হয়েছে তা লেখো। পরের মডেল টেস্টে সেই জায়গায় বাড়তি মনোযোগ দাও।</p>
+    <p>একটি ৬০ মিনিটের অনুশীলনে শুরুতে ৫ মিনিট প্রশ্ন পড়তে এবং শেষে ৫ মিনিট যাচাই করতে রাখো। মাঝের ৫০ মিনিট নম্বরের অনুপাতে ভাগ করে দেখো কোন পরিকল্পনা তোমার জন্য সুবিধাজনক।</p>
+    <p>ঘড়ি দেখে অস্থির হলে প্রতিটি প্রশ্নের বদলে অংশ শেষ করার পর সময় দেখো। অনুশীলনের ফল লিখে রাখলে পরের বার সময় ভাগ করা সহজ হবে।</p>
+  </template>
+  <template id="article4">
+    <p>একটি নির্দিষ্ট কাজ বেছে ২৫ মিনিট পড়ো, তারপর ৫ মিনিট বিরতি নাও। সময়টি নিজের প্রয়োজন অনুযায়ী বদলাতে পারো।</p>
+    <h3>পরিবেশ গুছিয়ে নাও</h3><p>অপ্রয়োজনীয় নোটিফিকেশন বন্ধ রাখো। সেশন শেষে কী শিখলে তা এক বাক্যে লেখো এবং পরের কাজ ঠিক করো।</p>
+    <p>শুরুর আগে টেবিলে শুধু প্রয়োজনীয় বই ও খাতা রাখো। যেমন, একটি সেশনে গণিতের তিনটি সমস্যা সমাধানের লক্ষ্য নিতে পারো। কাজ শেষ হলে পরের সেশনে নতুন লক্ষ্য ঠিক করো।</p>
+  </template>
+  <template id="article5">
+    <p>একটি ডকুমেন্টে শিরোনাম, অনুচ্ছেদ ও তালিকা সাজানোর অনুশীলন করো। স্প্রেডশিটে কয়েকটি নম্বর লিখে যোগফল বের করার চেষ্টা করো।</p>
+    <h3>তথ্য যাচাই</h3><p>অনলাইনে তথ্য পড়লে লেখক, প্রকাশের তারিখ ও মূল উৎস দেখো। গুরুত্বপূর্ণ তথ্য আরেকটি নির্ভরযোগ্য উৎসের সঙ্গে মিলিয়ে নাও।</p>
+    <p>একটি ছোট প্রকল্প বানাও। সপ্তাহের পড়ার সময় স্প্রেডশিটে লিখে মোট সময় হিসাব করো। তারপর ফলাফল নিয়ে একটি অনুচ্ছেদ তৈরি করো। নিজের কাজের কপি রেখে পরের সপ্তাহে তুলনা করো।</p>
+  </template>
+  <template id="article6">
+    <p>কোন বিষয়ে কাজ করতে ভালো লাগে এবং কোন কাজে সময়ের হিসাব ভুলে যাও, তা লিখে রাখো। পছন্দের ক্ষেত্রগুলোর পড়াশোনা ও কাজের ধরন সম্পর্কে জানো।</p>
+    <h3>ছোট পদক্ষেপ</h3><p>একটি দক্ষতা বেছে ছোট প্রকল্প করো। শিক্ষক বা অভিভাবকের সঙ্গে অভিজ্ঞতা নিয়ে কথা বলে পরের শেখার লক্ষ্য ঠিক করো।</p>
+    <p>ধরো, তুমি ছবি আঁকতে ভালোবাসো। একটি পোস্টার বানিয়ে দেখো কোন অংশে বেশি আগ্রহ পাচ্ছ। কাজটি উপভোগ করলে ডিজাইন শেখার সুযোগ সম্পর্কে জানতে পারো। সিদ্ধান্ত নেওয়ার আগে কয়েকটি ক্ষেত্র ঘুরে দেখা কাজে আসে।</p>
+  </template>
+  <section id="printArea" aria-hidden="true"></section>
+  <script>
+    const $ = s => document.querySelector(s);
+    const $$ = s => [...document.querySelectorAll(s)];
+    const bn = n => Number(n).toLocaleString("bn-BD", {useGrouping:false});
+    const normalize = s => s.toLowerCase().replace(/[০-৯]/g, n => String("০১২৩৪৫৬৭৮৯".indexOf(n))).trim();
+
+    const SUPPORT = "8801626360806";
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) $("#loader").remove();
+    else setTimeout(() => $("#loader")?.classList.add("done"), 300);
+    $("#year").textContent = bn(new Date().getFullYear());
+    const menu = $("#menuToggle"), nav = $("#navigation"), dropdown = $(".dropdown");
+    function closeMenu() {
+      nav.classList.remove("open"); dropdown.classList.remove("open");
+      menu.setAttribute("aria-expanded","false"); $("#courseMenu").setAttribute("aria-expanded","false");
+    }
+    menu.onclick = () => {
+      const open = nav.classList.toggle("open"); menu.setAttribute("aria-expanded",String(open));
+      if (!open) closeMenu();
+    };
+    $("#courseMenu").onclick = () => {
+      const open = dropdown.classList.toggle("open"); $("#courseMenu").setAttribute("aria-expanded",String(open));
+    };
+    nav.querySelectorAll("a").forEach(a => a.onclick = closeMenu);
+    document.addEventListener("click", e => {
+      if (!e.target.closest(".nav-wrap")) closeMenu();
+      else if (!dropdown.contains(e.target)) { dropdown.classList.remove("open"); $("#courseMenu").setAttribute("aria-expanded","false"); }
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+    $$("[data-close]").forEach(b => b.onclick = () => b.closest("dialog").close());
+    $("#loginButton").onclick = () => { closeMenu(); $("#loginModal").showModal(); };
+    $("#supportLink").href = "https://wa.me/" + SUPPORT;
+
+    // নমুনা রুটিন: দিন, সময়, বিষয়, মেন্টর, ধরন।
+    const schedules = {
+      junior: [["রবিবার","বিকেল ৪টা","গণিত · ভগ্নাংশ","নুসরাত","লাইভ ক্লাস"],["সোমবার","বিকেল ৫টা","বিজ্ঞান · পদার্থ","রায়হান","লাইভ ক্লাস"],["মঙ্গলবার","বিকেল ৪টা","ইংরেজি · Tense","তানভীর","লাইভ ক্লাস"],["বুধবার","বিকেল ৫টা","গণিত · অনুশীলন","মাহিন","মডেল টেস্ট"]],
+      ssc: [["রবিবার","সন্ধ্যা ৬টা","গণিত · বীজগণিত","মাহিন","লাইভ ক্লাস"],["সোমবার","সন্ধ্যা ৭টা","পদার্থবিজ্ঞান · গতি","রায়হান","লাইভ ক্লাস"],["মঙ্গলবার","সন্ধ্যা ৬টা","ইংরেজি · Writing","তানভীর","লাইভ ক্লাস"],["বৃহস্পতিবার","সন্ধ্যা ৭টা","রসায়ন · পর্যায় সারণি","সুমাইয়া","মডেল টেস্ট"]],
+      hsc: [["রবিবার","রাত ৮টা","পদার্থবিজ্ঞান · ভেক্টর","রায়হান","লাইভ ক্লাস"],["সোমবার","সন্ধ্যা ৭টা","রসায়ন · পরমাণু","সুমাইয়া","লাইভ ক্লাস"],["বুধবার","রাত ৮টা","উচ্চতর গণিত · ম্যাট্রিক্স","মাহিন","লাইভ ক্লাস"],["বৃহস্পতিবার","সন্ধ্যা ৭টা","আইসিটি · সংখ্যা পদ্ধতি","রাফি","মডেল টেস্ট"]]
+    };
+    const levels = {junior:"ক্লাস ৫–৮",ssc:"এসএসসি (৯–১০)",hsc:"এইচএসসি (১১–১২)"};
+    // ঢাকার বর্তমান তারিখকে UTC date হিসেবে রেখে সপ্তাহ গণনা।
+    const parts = new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Dhaka",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(new Date());
+    const part = type => Number(parts.find(p => p.type === type).value);
+    const today = new Date(Date.UTC(part("year"),part("month")-1,part("day")));
+    const addDays = n => new Date(today.getTime()+n*86400000);
+    const dateText = d => d.toLocaleDateString("bn-BD",{timeZone:"UTC",day:"numeric",month:"long",year:"numeric"});
+    const sunday = -today.getUTCDay();
+    $("#weekLabel").textContent = dateText(addDays(sunday)) + " – " + dateText(addDays(sunday+6));
+    const friday = (5-today.getUTCDay()+7)%7 || 7;
+    $("#examDate").textContent = "পরবর্তী শুক্রবার · " + dateText(addDays(friday)) + " · নমুনা সময়সূচি";
+    let level = "junior";
+    function renderRoutine() {
+      $("#routineRows").replaceChildren(...schedules[level].map(row => {
+        const tr = document.createElement("tr");
+        row.forEach((value,i) => {
+          const td = document.createElement("td");
+          if (i === 4) {
+            const badge = document.createElement("span"); badge.className = "status " + (value === "মডেল টেস্ট" ? "test" : "");
+            badge.textContent = value; td.append(badge);
+          } else td.textContent = value;
+          tr.append(td);
+        });
+        return tr;
+      }));
+    }
+    $$("#routineFilters button").forEach(b => b.onclick = () => {
+      level = b.dataset.level;
+      $$("#routineFilters button").forEach(x => { x.classList.toggle("selected",x===b); x.setAttribute("aria-pressed",String(x===b)); });
+      renderRoutine();
+    });
+    renderRoutine();
+    $("#downloadRoutine").onclick = () => $("#pdfModal").showModal();
+    $("#printButton").onclick = () => {
+      const area = $("#printArea"); area.replaceChildren();
+      const title = document.createElement("h1"); title.textContent = "আলোক একাডেমি — " + levels[level];
+      const week = document.createElement("p"); week.textContent = $("#weekLabel").textContent;
+      const table = document.createElement("table"); table.append($(".routine-panel table thead").cloneNode(true), $("#routineRows").cloneNode(true));
+      table.querySelector("tbody").removeAttribute("id");
+      area.append(title,week,table);
+      $("#pdfModal").close(); window.print();
+    };
+    $("#syllabusButton").onclick = () => $("#syllabusModal").showModal();
+
+    let category = "all";
+    const cards = $$(".blog-card");
+    function filterBlog() {
+      const q = normalize($("#blogSearch").value); let count = 0;
+      cards.forEach(c => {
+        c.hidden = !((category === "all" || c.dataset.category === category) && normalize(c.textContent).includes(q));
+        if (!c.hidden) count++;
+      });
+      $("#resultCount").textContent = bn(count) + "টি আর্টিকেল পাওয়া গেছে";
+      $("#emptyState").hidden = count > 0;
+    }
+    $$("#blogFilters button").forEach(b => b.onclick = () => {
+      category = b.dataset.filter;
+      $$("#blogFilters button").forEach(x => { x.classList.toggle("selected",x===b); x.setAttribute("aria-pressed",String(x===b)); });
+      filterBlog();
+    });
+    $("#blogSearch").addEventListener("input",filterBlog);
+    filterBlog();
+    $$("[data-read]").forEach(b => b.onclick = () => {
+      const card = b.closest(".blog-card");
+      $("#readerTitle").textContent = card.querySelector("h3").textContent;
+      $("#readerBody").replaceChildren(document.getElementById(card.dataset.article).content.cloneNode(true));
+      $("#readerModal").showModal();
+    });
+    $("#reminderForm").addEventListener("submit",e => {
+      e.preventDefault();
+      const value = $("#contactValue").value.trim();
+      const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) || /^01[3-9][0-9]{8}$/.test(normalize(value));
+      const status = $("#reminderStatus");
+      if (!valid) { status.textContent = "সঠিক মোবাইল নম্বর বা ইমেইল দিন।"; return; }
+      status.replaceChildren();
+      const link = document.createElement("a");
+      link.href = "https://wa.me/" + SUPPORT + "?text=" + encodeURIComponent("সাপ্তাহিক রুটিন ও পরীক্ষার রিমাইন্ডার চাই। যোগাযোগ: " + value);
+      link.target = "_blank"; link.rel = "noopener noreferrer"; link.textContent = "WhatsApp খুলে অনুরোধ পাঠান ↗";
+      status.append(link);
+    });
+    if (!reduced && "IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add("visible"); observer.unobserve(e.target); }
+      }),{threshold:.08});
+      $$(".blog-card, .section-head, .exam-banner, .reminder").forEach((el,i) => {
+        el.style.setProperty("--delay",(i%3)*55+"ms"); el.classList.add("reveal"); observer.observe(el);
+      });
+    }
+  </script>
+</body>
+</html>

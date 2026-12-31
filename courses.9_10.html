@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1120">
+  <title>ক্লাস ৯–১০ কোর্স | আলোক একাডেমি</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="courses.css">
+</head>
+<body>
+  <a class="skip-link" href="#courses">কোর্স তালিকায় যান</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <!-- REPLACE LOGO IMAGE HERE -->
+        <img src="logo.png" alt="প্রতিষ্ঠানের লোগো" width="172" height="56">
+      </a>
+      <button class="hamburger" id="menuToggle" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="navigation">☰</button>
+      <nav id="navigation" class="navigation" aria-label="প্রধান নেভিগেশন">
+        <a href="index.html">হোম</a>
+        <div class="dropdown">
+          <button class="current-section" id="courseMenu" aria-expanded="false">কোর্সসমূহ ▾</button>
+          <div class="dropdown-list">
+            <a href="courses_5_8.html">ক্লাস ৫–৮</a>
+            <a href="courses.9_10.html" aria-current="page">এসএসসি ৯–১০</a>
+            <a href="courses_11_12.html">এইচএসসি ১১–১২</a>
+          </div>
+        </div>
+        <a href="free_courses.html">ফ্রি কোর্স</a>
+        <a href="book_store.html">বুক স্টোর</a>
+        <a href="routine_blog.html">রুটিন ও ব্লগ</a>
+        <a href="contact.html">যোগাযোগ</a>
+      </nav>
+      <button class="btn primary nav-cta" data-enroll="সাধারণ ভর্তি">লগইন / ভর্তি হোন</button>
+    </div>
+  </header>
+  <main>
+    <section class="junior-hero">
+      <div class="container hero-content">
+        <nav class="breadcrumb" aria-label="ব্রেডক্রাম্ব">
+          <a href="index.html">হোম</a><span>›</span><a href="#courses">কোর্সসমূহ</a><span>›</span><span aria-current="page">ক্লাস ৯ - ১০</span>
+        </nav>
+        <span class="badge"><i></i> এসএসসি ফাউন্ডেশন প্রোগ্রাম</span>
+        <h1>ক্লাস ৯ থেকে ১০-এর <em>সম্পূর্ণ একাডেমিক প্রস্তুতি</em></h1>
+        <p>বেসিক মজবুত করো এখন থেকেই—লাইভ ক্লাস, অ্যানিমেটেড লেকচার ও সাপ্তাহিক পরীক্ষার মাধ্যমে।</p>
+        <div class="hero-stats">
+          <div><strong>২টি</strong><span>শ্রেণি</span></div>
+          <div><strong>২০+</strong><span>কোর্সের পরিকল্পনা</span></div>
+          <div><strong>অভিজ্ঞ</strong><span>মেন্টর</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="section container" id="courses">
+      <div class="section-head">
+        <span class="eyebrow">এসএসসি কোর্স ক্যাটালগ</span>
+        <h2>নিজের কোর্স খুঁজে নাও</h2>
+        <p>শ্রেণি ও বিষয় বেছে পছন্দের কোর্সের বিস্তারিত দেখো।</p>
+      </div>
+      <div class="filter-panel">
+        <div class="filter-row" id="classFilters" aria-label="শ্রেণি অনুযায়ী ফিল্টার">
+          <span class="filter-label">শ্রেণি</span>
+          <button class="selected" data-class="all" aria-pressed="true">সব ক্লাস</button>
+          <button data-class="9" aria-pressed="false">ক্লাস ৯</button>
+          <button data-class="10" aria-pressed="false">ক্লাস ১০</button>
+          <button data-class="free" aria-pressed="false">ফ্রি কোর্স</button>
+          <button data-class="paid" aria-pressed="false">পেইড কোর্স</button>
+        </div>
+        <div class="filter-row" id="subjectFilters" aria-label="বিষয় অনুযায়ী ফিল্টার">
+          <span class="filter-label">বিষয়</span>
+          <button class="selected" data-subject="all" aria-pressed="true">সব বিষয়</button>
+          <button data-subject="math" aria-pressed="false">গণিত (Math)</button>
+          <button data-subject="science" aria-pressed="false">বিজ্ঞান (Science)</button>
+          <button data-subject="english" aria-pressed="false">ইংরেজি (English)</button>
+          <button data-subject="ict" aria-pressed="false">আইসিটি (ICT)</button>
+          <button data-subject="all-in-one" aria-pressed="false">অল-ইন-ওয়ান ব্যাচ</button>
+        </div>
+        <label class="search"><span aria-hidden="true">⌕</span>
+          <input id="courseSearch" type="search" placeholder="কোর্স বা বিষয় খুঁজুন..." aria-label="কোর্স বা বিষয় খুঁজুন">
+        </label>
+      </div>
+      <p id="resultCount" class="result-count" role="status" aria-live="polite"></p>
+      <div class="course-grid" id="courseGrid">
+        <article class="panel course-card" data-level="10" data-subject="math science" data-type="paid" data-keywords="গণিত বিজ্ঞান math science" data-youtube="">
+          <!--  ক্লাস ১০ - গণিত ও বিজ্ঞান মাস্টার ব্যাচ -->
+          <img class="cover" src="cours_9_10_image/WhatsApp Image 2026-12-30 at 10.53.48 AM (1).jpeg" alt="ক্লাস ১০ - গণিত ও বিজ্ঞান মাস্টার ব্যাচ" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span>ক্লাস ১০</span><span class="paid">পেইড</span></div>
+            <h3>ক্লাস ১০ - গণিত ও বিজ্ঞান মাস্টার ব্যাচ</h3>
+            <p>মেন্টর রায়হান আহমেদ</p><p>৬০টি লাইভ ক্লাস · ২০টি পরীক্ষা</p>
+            <div class="price">৳ ৮৫০ <del>৳ ১,৫০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-join>ভর্তি হোন</button><button class="btn outline" data-detail>বিস্তারিত / ডেমো</button></div>
+          </div>
+        </article>
+         
+        <article class="panel course-card" data-level="9" data-subject="all-in-one" data-type="paid" data-keywords="সব বিষয় academic all in one" data-youtube="">
+          <!-- ক্লাস ৯ - অল-ইন-ওয়ান একাডেমিক প্রোগ্রাম -->
+          <img class="cover" src="cours_9_10_image/WhatsApp Image 2026-12-30 at 10.53.48 AM (2).jpeg" alt="ক্লাস ৯ - অল-ইন-ওয়ান একাডেমিক প্রোগ্রাম" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span>ক্লাস ৯</span><span class="paid">পেইড</span></div>
+            <h3>ক্লাস ৯ - অল-ইন-ওয়ান একাডেমিক প্রোগ্রাম</h3>
+            <p>মেন্টর নুসরাত জাহান</p><p>৮০টি লাইভ ক্লাস · ২৫টি পরীক্ষা</p>
+            <div class="price">৳ ১,২৫০ <del>৳ ১,৮০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-join>ভর্তি হোন</button><button class="btn outline" data-detail>বিস্তারিত / ডেমো</button></div>
+          </div>
+        </article>
+
+        <article class="panel course-card" data-level="9" data-subject="english" data-type="paid" data-keywords="ইংরেজি grammar english" data-youtube="">
+          <!--  ক্লাস ৯ - ইংরেজি গ্রামার ও রাইটিং -->
+          <img class="cover" src="cours_9_10_image/WhatsApp Image 2026-12-30 at 10.53.48 AM.jpeg" alt="ক্লাস ৯ - ইংরেজি গ্রামার ও রাইটিং" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span>ক্লাস ৯</span><span class="paid">পেইড</span></div>
+            <h3>ক্লাস ৯ - ইংরেজি গ্রামার ও রাইটিং</h3>
+            <p>মেন্টর তানভীর হাসান</p><p>৩৫টি লাইভ ক্লাস · ১০টি পরীক্ষা</p>
+            <div class="price">৳ ৬৫০ <del>৳ ১,০০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-join>ভর্তি হোন</button><button class="btn outline" data-detail>বিস্তারিত / ডেমো</button></div>
+          </div>
+        </article>
+
+        <article class="panel course-card" data-level="10" data-subject="math" data-type="paid" data-keywords="গণিত higher math" data-youtube="">
+          <!--  ক্লাস ১০ - সাধারণ ও উচ্চতর গণিত -->
+          <img class="cover" src="cours_9_10_image/WhatsApp Image 2026-12-30 at 10.53.49 AM (1).jpeg" alt="ক্লাস ১০ - সাধারণ ও উচ্চতর গণিত" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span>ক্লাস ১০</span><span class="paid">পেইড</span></div>
+            <h3>ক্লাস ১০ - সাধারণ ও উচ্চতর গণিত</h3>
+            <p>মেন্টর মাহিন ইসলাম</p><p>৪০টি লাইভ ক্লাস · ১২টি পরীক্ষা</p>
+            <div class="price">৳ ৭৫০ <del>৳ ১,২০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-join>ভর্তি হোন</button><button class="btn outline" data-detail>বিস্তারিত / ডেমো</button></div>
+          </div>
+        </article>
+
+        <article class="panel course-card" data-level="9" data-subject="ict" data-type="paid" data-keywords="আইসিটি কম্পিউটার ict computer" data-youtube="">
+          <!--  ক্লাস ৯ - আইসিটি ও ডিজিটাল দক্ষতা -->
+          <img class="cover" src="cours_9_10_image/WhatsApp Image 2026-12-30 at 10.53.49 AM (2).jpeg" alt="ক্লাস ৯ - আইসিটি ও ডিজিটাল দক্ষতা" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span>ক্লাস ৯</span><span class="paid">পেইড</span></div>
+            <h3>ক্লাস ৯ - আইসিটি ও ডিজিটাল দক্ষতা</h3>
+            <p>মেন্টর রাফি করিম</p><p>২৪টি লাইভ ক্লাস · ৮টি পরীক্ষা</p>
+            <div class="price">৳ ৪৫০ <del>৳ ৭৫০</del></div>
+            <div class="card-actions"><button class="btn primary" data-join>ভর্তি হোন</button><button class="btn outline" data-detail>বিস্তারিত / ডেমো</button></div>
+          </div>
+        </article>
+
+        <article class="panel course-card" data-level="10" data-subject="english" data-type="paid" data-keywords="ইংরেজি english writing" data-youtube="">
+          <!--  ক্লাস ১০ - ইংরেজি রিডিং ও রাইটিং -->
+          <img class="cover" src="cours_9_10_image/WhatsApp Image 2026-12-30 at 10.53.49 AM.jpeg" alt="ক্লাস ১০ - ইংরেজি রিডিং ও রাইটিং" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span>ক্লাস ১০</span><span class="paid">পেইড</span></div>
+            <h3>ক্লাস ১০ - ইংরেজি রিডিং ও রাইটিং</h3>
+            <p>মেন্টর সুমাইয়া ইসলাম</p><p>৩২টি লাইভ ক্লাস · ১০টি পরীক্ষা</p>
+            <div class="price">৳ ৬৯০ <del>৳ ১,১০০</del></div>
+            <div class="card-actions"><button class="btn primary" data-join>ভর্তি হোন</button><button class="btn outline" data-detail>বিস্তারিত / ডেমো</button></div>
+          </div>
+        </article>
+
+        <article class="panel course-card" data-level="9" data-subject="science" data-type="free" data-keywords="বিজ্ঞান science foundation" data-youtube="">
+          <!--  ক্লাস ৯ - বিজ্ঞান ফাউন্ডেশন -->
+          <img class="cover" src="cours_9_10_image/WhatsApp Image 2026-12-30 at 10.53.50 AM (1).jpeg" alt="ক্লাস ৯ - বিজ্ঞান ফাউন্ডেশন" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span>ক্লাস ৯</span><span class="free">ফ্রি</span></div>
+            <h3>ক্লাস ৯ - বিজ্ঞান ফাউন্ডেশন</h3>
+            <p>মেন্টর নুসরাত জাহান</p><p>১২টি ভিডিও ক্লাস · ৩টি পরীক্ষা</p>
+            <div class="price">ফ্রি </div>
+            <div class="card-actions"><button class="btn primary" data-join>ভর্তি হোন</button><button class="btn outline" data-detail>বিস্তারিত / ডেমো</button></div>
+          </div>
+        </article>
+
+        <article class="panel course-card" data-level="10" data-subject="math" data-type="free" data-keywords="গণিত math foundation" data-youtube="">
+          <!--  ক্লাস ১০ - গণিত ফাউন্ডেশন -->
+          <img class="cover" src="cours_9_10_image/WhatsApp Image 2026-12-30 at 10.53.50 AM.jpeg" alt="ক্লাস ১০ - গণিত ফাউন্ডেশন" width="640" height="360" loading="lazy">
+          <div class="card-body">
+            <div class="tags"><span>ক্লাস ১০</span><span class="free">ফ্রি</span></div>
+            <h3>ক্লাস ১০ - গণিত ফাউন্ডেশন</h3>
+            <p>মেন্টর মাহিন ইসলাম</p><p>১৫টি ভিডিও ক্লাস · ৪টি পরীক্ষা</p>
+            <div class="price">ফ্রি </div>
+            <div class="card-actions"><button class="btn primary" data-join>ভর্তি হোন</button><button class="btn outline" data-detail>বিস্তারিত / ডেমো</button></div>
+          </div>
+        </article>
+      </div>
+      <div id="emptyState" class="empty" hidden>কোনো কোর্স পাওয়া যায়নি। অন্য ফিল্টার বেছে নাও। <button class="btn outline" id="resetFilters">ফিল্টার মুছুন</button></div>
+    </section>
+    <section class="section tinted" id="demo">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">শুরুটা হোক ফ্রি</span><h2>ক্লাস ৯-১০ ফ্রি ডেমো ক্লাস</h2><p>ভর্তির আগে নমুনা ক্লাস দেখে নাও।</p></div>
+        <div class="demo-grid">
+          <article class="panel">
+            <!-- ========================================== -->
+            <!-- REPLACE VIDEO FILE OR YOUTUBE LINK BELOW -->
+            <!-- ========================================== -->
+
+            <iframe width="802" height="461" src="https://www.youtube.com/embed/tKB60r9JHm8?list=PLmmBEIweS2ktku0PF3VW35Bs85PdtlIzs" title="Vector Lecture 01 || HSC Physics 1st Chapter 2 || RMH || Redwan Hushen" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>            <div class="card-body"><span class="tag">ফ্রি</span><h3>গণিতের সহজ সমাধান</h3></div>
+          </article>
+          <article class="panel">
+            <!-- ========================================== -->
+            <!-- REPLACE VIDEO FILE OR YOUTUBE LINK BELOW -->
+            <!-- ========================================== -->
+
+            <iframe width="802" height="461" src="https://www.youtube.com/embed/cAcD7Y-59EM" title="🔥এক ক্লাসে &quot;রসায়নের ধারণা&quot; সম্পূর্ণ কমপ্লিট! Class 9-10 || Chemistry Chapter-1 || Basic to Pro || RM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>            <div class="card-body"><span class="tag">ফ্রি</span><h3>বিজ্ঞানের মৌলিক ধারণা</h3></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section container">
+      <div class="section-head"><span class="eyebrow">আমাদের লক্ষ্য</span><h2>এসএসসি প্রস্তুতি কেন গুরুত্বপূর্ণ?</h2></div>
+      <div class="feature-grid">
+        <article class="panel feature"><span>০১</span><h3>মজবুত বেসিক গঠন</h3><p>ধাপে ধাপে ধারণা পরিষ্কার করে এসএসসি পরীক্ষার প্রস্তুতি নাও।</p></article>
+        <article class="panel feature"><span>০২</span><h3>ইন্টারঅ্যাক্টিভ কুইজ ও পরীক্ষা</h3><p>নিয়মিত অনুশীলনে নিজের অগ্রগতি যাচাই করো।</p></article>
+        <article class="panel feature"><span>০৩</span><h3>অভিভাবক প্রগ্রেস রিপোর্ট</h3><p>শিক্ষার্থীর শেখার অগ্রগতি বুঝতে রিপোর্ট ব্যবহার করুন।</p></article>
+      </div>
+    </section>
+    <section class="section tinted" id="faq">
+      <div class="container narrow">
+        <div class="section-head"><span class="eyebrow">অভিভাবকদের জন্য</span><h2>সাধারণ জিজ্ঞাসা</h2></div>
+        <div class="faq">
+          <details><summary>ক্লাস কখন হয়?</summary><p>ব্যাচভেদে সময় আলাদা হতে পারে। ভর্তি করার আগে সাপোর্ট থেকে রুটিন জেনে নিন।</p></details>
+          <details><summary>মিস করলে রেকর্ডেড ক্লাস পাওয়া যাবে?</summary><p>রেকর্ডিংয়ের সুবিধা ও মেয়াদ সংশ্লিষ্ট কোর্সের জন্য সাপোর্টে যাচাই করুন।</p></details>
+          <details><summary>মোবাইল দিয়ে ক্লাস করা যাবে?</summary><p>ইন্টারনেট সংযোগসহ মোবাইল ব্রাউজার থেকে ডেমো ক্লাস দেখা যায়। লাইভ ক্লাসের ব্যবস্থা সাপোর্টে জেনে নিন।</p></details>
+          <details><summary>ফ্রি কোর্সে কীভাবে ভর্তি হব?</summary><p>ফ্রি কোর্স ফিল্টার বেছে নিন, তারপর ভর্তি হোন বাটন থেকে WhatsApp-এ অনুরোধ পাঠান।</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html">
+        <!--  LOGO IMAGE HERE -->
+        <img src="logo.png" alt="প্রতিষ্ঠানের লোগো" width="172" height="56"></a><p>নিজের গতিতে শেখার অনলাইন প্ল্যাটফর্ম।</p></div>
+      <div><h3>দ্রুত লিংক</h3><a href="index.html">হোম</a><a href="#courses">এসএসসি কোর্স</a><a href="#demo">ফ্রি ডেমো</a><a href="#">সাধারণ জিজ্ঞাসা</a></div>
+      <div><h3>রিসোর্স</h3><a href="book_store.html">বুক স্টোর</a><a href="#">শিক্ষকরা</a><a href="routine_blog.html">রুটিন ও কমিউনিটি</a></div>
+      <div><h3>যোগাযোগ</h3><a href="tel:+8801710740447">০১৭১০৭৪০৪৪৭</a><a href="mailto:hello@example.com">hello@example.com</a><p>সকাল ১০টা – রাত ১০টা</p></div>
+    </div>
+    <div class="container footer-extra">
+      <div><h3>অ্যাপ ডাউনলোড</h3>
+        <!--  আসল অ্যাপ স্টোর ব্যাজ ও লিংক  -->
+        <a href="#"><img src="https://placehold.co/150x46/151F32/F8FAFC?text=Google+Play" alt="Google Play" loading="lazy"></a>
+        <a href="#"><img src="https://placehold.co/150x46/151F32/F8FAFC?text=App+Store" alt="App Store" loading="lazy"></a>
+      </div>
+      <div><h3>পেমেন্ট পদ্ধতি</h3>
+        <!--  পেমেন্ট আইকন -->
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=bKash" alt="বিকাশ" loading="lazy">
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=Nagad" alt="নগদ" loading="lazy">
+        <img src="https://placehold.co/90x40/151F32/F8FAFC?text=Rocket" alt="রকেট" loading="lazy">
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> আলোক একাডেমি · সর্বস্বত্ব সংরক্ষিত</div>
+  </footer>
+  <dialog id="detailModal" class="modal">
+    <div class="modal-head"><h2 id="detailTitle">কোর্স বিস্তারিত</h2><button type="button" data-close aria-label="বন্ধ করুন">×</button></div>
+    <p id="detailInfo"></p>
+    <h3>কোর্সে যা থাকছে</h3>
+    <ul id="syllabus"></ul>
+    <!-- ========================================== -->
+    <!-- REPLACE VIDEO FILE OR YOUTUBE LINK BELOW -->
+    <!-- ========================================== -->
+    <iframe id="detailVideo" class="cover" title="কোর্স ডেমো" frameborder="0" allow="encrypted-media; picture-in-picture; web-share" allowfullscreen hidden></iframe>
+    <button class="btn primary" id="detailJoin" type="button">এই কোর্সে ভর্তি হোন</button>
+  </dialog>
+  <dialog id="enrollModal" class="modal">
+    <div class="modal-head"><h2 id="enrollTitle">ভর্তি হোন</h2><button type="button" data-close aria-label="বন্ধ করুন">×</button></div>
+    <p>তথ্য দিয়ে ভর্তি সহায়তার জন্য WhatsApp-এ অনুরোধ পাঠান।</p>
+    <form id="enrollForm">
+      <label>শিক্ষার্থীর নাম <input name="name" required autocomplete="name"></label>
+      <label>অভিভাবকের ফোন <input name="phone" type="tel" required pattern="01[0-9]{9}" placeholder="01XXXXXXXXX" autocomplete="tel"></label>
+      <button class="btn primary" type="submit">WhatsApp-এ পাঠান</button>
+      <p id="formStatus" role="status"></p>
+    </form>
+  </dialog>
+  <script>
+    const $ = s => document.querySelector(s);
+    const $$ = s => [...document.querySelectorAll(s)];
+
+    const SUPPORT_WHATSAPP = "8801626360806";
+    const bn = n => Number(n).toLocaleString("bn-BD", {useGrouping:false});
+    $("#year").textContent = bn(new Date().getFullYear());
+    const menu = $("#menuToggle"), nav = $("#navigation");
+    function closeMenu() {
+      nav.classList.remove("open");
+      $(".dropdown").classList.remove("open");
+      $("#courseMenu").setAttribute("aria-expanded", "false");
+      menu.setAttribute("aria-expanded", "false");
+      menu.setAttribute("aria-label", "মেনু খুলুন");
+    }
+    menu.onclick = () => {
+      const open = nav.classList.toggle("open");
+      menu.setAttribute("aria-expanded", String(open));
+      menu.setAttribute("aria-label", open ? "মেনু বন্ধ করুন" : "মেনু খুলুন");
+    };
+    $("#courseMenu").addEventListener("click", () => {
+      const open = $(".dropdown").classList.toggle("open");
+      $("#courseMenu").setAttribute("aria-expanded", String(open));
+    });
+    nav.querySelectorAll("a").forEach(a => a.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeMenu(); });
+    document.addEventListener("click", e => { if (!e.target.closest(".nav-wrap")) closeMenu(); else if (!e.target.closest(".dropdown")) { $(".dropdown").classList.remove("open"); $("#courseMenu").setAttribute("aria-expanded","false"); } });
+    let classFilter = "all", subjectFilter = "all";
+    const cards = $$(".course-card");
+    function filterCards() {
+      const query = $("#courseSearch").value.trim().toLowerCase();
+      let count = 0;
+      cards.forEach(card => {
+        const level = classFilter === "all" || card.dataset.level === classFilter || card.dataset.type === classFilter;
+        const subject = subjectFilter === "all" || card.dataset.subject.split(" ").includes(subjectFilter);
+        const search = !query || (card.textContent + " " + card.dataset.keywords + " " + card.dataset.level).toLowerCase().includes(query);
+        card.hidden = !(level && subject && search);
+        if (!card.hidden) count++;
+      });
+      $("#resultCount").textContent = bn(count) + "টি কোর্স পাওয়া গেছে";
+      $("#emptyState").hidden = count > 0;
+    }
+    function selectFilter(group, button, key) {
+      group.querySelectorAll("button").forEach(b => {
+        b.classList.toggle("selected", b === button);
+        b.setAttribute("aria-pressed", String(b === button));
+      });
+      if (key === "class") classFilter = button.dataset.class;
+      else subjectFilter = button.dataset.subject;
+      filterCards();
+    }
+    $$("#classFilters button").forEach(b => b.onclick = () => selectFilter($("#classFilters"), b, "class"));
+    $$("#subjectFilters button").forEach(b => b.onclick = () => selectFilter($("#subjectFilters"), b, "subject"));
+    $("#courseSearch").addEventListener("input", filterCards);
+    $("#resetFilters").onclick = () => {
+      $("#courseSearch").value = "";
+      selectFilter($("#classFilters"), $("#classFilters button"), "class");
+      selectFilter($("#subjectFilters"), $("#subjectFilters button"), "subject");
+    };
+    filterCards();
+    const detail = $("#detailModal"), enroll = $("#enrollModal");
+    let selectedCourse = "";
+    function courseTitle(card) { return card.querySelector("h3").textContent; }
+    function openEnroll(title) {
+      selectedCourse = title;
+      $("#enrollTitle").textContent = title;
+      $("#enrollForm").reset();
+      $("#formStatus").textContent = "";
+      closeMenu();
+      enroll.showModal();
+    }
+    cards.forEach(card => {
+      card.querySelector("[data-join]").onclick = () => openEnroll(courseTitle(card));
+      card.querySelector("[data-detail]").onclick = () => {
+        selectedCourse = courseTitle(card);
+        $("#detailTitle").textContent = selectedCourse;
+        $("#detailInfo").textContent = card.querySelector(".price").textContent.trim();
+        const syllabi = [
+  [
+    "বীজগণিত ও জ্যামিতি",
+    "পদার্থবিজ্ঞান ও রসায়নের ধারণা",
+    "অধ্যায়ভিত্তিক মডেল টেস্ট"
+  ],
+  [
+    "বাংলা ও ইংরেজি",
+    "গণিত ও বিজ্ঞান",
+    "সাপ্তাহিক মূল্যায়ন"
+  ],
+  [
+    "Grammar ও sentence correction",
+    "Reading comprehension",
+    "Writing practice"
+  ],
+  [
+    "বীজগণিত ও ত্রিকোণমিতি",
+    "জ্যামিতি",
+    "বোর্ড প্রশ্ন অনুশীলন"
+  ],
+  [
+    "কম্পিউটার ও তথ্যপ্রযুক্তি",
+    "ডিজিটাল ডকুমেন্ট",
+    "তথ্য আদানপ্রদান"
+  ],
+  [
+    "Reading comprehension",
+    "Paragraph ও composition",
+    "Grammar practice"
+  ],
+  [
+    "বিজ্ঞানের মৌলিক ধারণা",
+    "পদার্থ ও শক্তি",
+    "অধ্যায়ভিত্তিক কুইজ"
+  ],
+  [
+    "সংখ্যা ও বীজগণিত",
+    "জ্যামিতির অনুশীলন",
+    "মডেল টেস্ট"
+  ]
+];
+        const topics = syllabi[cards.indexOf(card)];
+        $("#syllabus").replaceChildren(...topics.map(t => {
+          const li = document.createElement("li"); li.textContent = t; return li;
+        }));
+        const frame = $("#detailVideo");
+        frame.hidden = false;
+        setYoutubeFrame(frame, card.dataset.youtube);
+        detail.showModal();
+      };
+    });
+    $("#detailJoin").onclick = () => { detail.close(); openEnroll(selectedCourse); };
+    detail.addEventListener("close", () => { const frame = $("#detailVideo"); frame.removeAttribute("src"); frame.removeAttribute("srcdoc"); frame.hidden = true; });
+    $$("[data-enroll]").forEach(b => b.onclick = () => openEnroll(b.dataset.enroll));
+    $$("[data-close]").forEach(b => b.onclick = () => b.closest("dialog").close());
+    $("#enrollForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const msg = "ভর্তির অনুরোধ: " + selectedCourse + "\nনাম: " + f.get("name") + "\nফোন: " + f.get("phone");
+      const link = document.createElement("a");
+      link.href = "https://wa.me/" + SUPPORT_WHATSAPP + "?text=" + encodeURIComponent(msg);
+      link.target = "_blank"; link.rel = "noopener noreferrer";
+      link.click();
+      $("#formStatus").textContent = "WhatsApp খুলে বার্তাটি পাঠিয়ে দিন।";
+    });
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      }), {threshold: .08});
+      $$(".panel, .section-head").forEach((el,i) => {
+        el.style.setProperty("--delay", (i % 4) * 45 + "ms");
+        el.classList.add("reveal");
+        observer.observe(el);
+      });
+    }
+  </script>
+<script>
+  function setYoutubeFrame(frame, value) {
+    frame.removeAttribute("srcdoc");
+    frame.removeAttribute("src");
+    let id = "";
+    try {
+      const url = new URL((value || "").trim());
+      const host = url.hostname.toLowerCase();
+      const parts = url.pathname.split("/").filter(Boolean);
+      if (host === "youtu.be") id = parts[0] || "";
+      else if (["youtube.com", "www.youtube.com", "m.youtube.com", "www.youtube-nocookie.com"].includes(host)) {
+        id = url.searchParams.get("v") || (["embed", "shorts", "live"].includes(parts[0]) ? parts[1] : "") || "";
+      }
+    } catch {}
+    if (/^[A-Za-z0-9_-]{11}$/.test(id)) {
+      frame.src = "https://www.youtube-nocookie.com/embed/" + id;
+    } else {
+      frame.srcdoc = '<body style="background:#0b1120;color:#94a3b8;display:grid;place-items:center;font-family:sans-serif">এখানে YouTube লিংক বসান</body>';
+    }
+  }
+  document.querySelectorAll("iframe[data-youtube]").forEach(frame => setYoutubeFrame(frame, frame.dataset.youtube));
+</script>
+</body>
+</html>
