@@ -967,3 +967,198 @@ video,
 @media (prefers-reduced-motion: reduce) {
   .brand-art .bb-motion { animation: none; }
 }
+
+/* Responsive video cards */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.video-grid iframe,
+#videoModal iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: var(--bg);
+}
+
+#videoModal iframe {
+  border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+  .video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .course-card .card-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    padding-top: 10px;
+  }
+
+  .course-card .card-actions .btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 40px;
+    padding: 5px 4px;
+    font-size: 12px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Phone product cards: two compact cards per row. */
+@media (max-width: 480px) {
+  .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .course-card,
+  .course-card .card-body {
+    min-width: 0;
+  }
+
+  .course-card .cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .course-card .card-body {
+    width: 100%;
+    padding: 9px;
+    align-items: stretch;
+  }
+
+  .course-card .tags {
+    gap: 4px;
+  }
+
+  .course-card .tags span {
+    padding: 3px 6px;
+    font-size: 10px;
+  }
+
+  .course-card .card-body h3 {
+    font-size: 14px;
+    line-height: 1.2;
+    margin: 5px 0 4px;
+    overflow-wrap: anywhere;
+  }
+
+  .course-card .card-body p {
+    font-size: 11px;
+    line-height: 1.25;
+  }
+
+  .course-card .card-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+    padding-top: 9px;
+  }
+
+  .course-card .card-actions .btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 38px;
+    padding: 5px 3px;
+    font-size: 10px;
+    line-height: 1.2;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .video-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .video-grid,
+  .community-grid {
+    width: calc(100% + 32px);
+    margin-left: -16px;
+  }
+
+  .video-grid > .panel,
+  .community-grid > .panel {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .video-grid iframe,
+  .playlist iframe,
+  #videoModal iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+@media (max-width: 360px) {
+  .video-grid,
+  .community-grid {
+    width: calc(100% + 20px);
+    margin-left: -10px;
+  }
+
+  .course-card .card-body {
+    padding: 7px;
+  }
+
+  .course-card .card-body h3 {
+    font-size: 13px;
+  }
+
+  .course-card .card-actions .btn {
+    font-size: 9px;
+    padding-inline: 2px;
+  }
+}
+
+/* Use the phone viewport itself for YouTube embeds, not a narrow parent width. */
+@media (max-width: 480px) {
+  .video-grid iframe,
+  .community-grid .playlist iframe {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    height: 56.25vw !important;
+    aspect-ratio: auto !important;
+  }
+}
+
+/* Remove page-entry and scroll-reveal motion. */
+.preloader {
+  display: none !important;
+}
+
+.reveal,
+.reveal.visible {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+.brand-art .bb-motion {
+  animation: none !important;
+}
+
+/* Force every YouTube frame to fill its card, including the phone layout. */
+.video-grid iframe,
+.community-grid .playlist iframe,
+#videoModal iframe {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: auto !important;
+  aspect-ratio: 16 / 9 !important;
+}

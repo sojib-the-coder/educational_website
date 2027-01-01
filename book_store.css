@@ -309,3 +309,112 @@ p { color: var(--muted); }
     padding: 8px 4px;
   }
 }
+
+/* Compact cards: three columns on computers, two on phones. */
+.book-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.book-card .cover-wrap {
+  aspect-ratio: 4 / 3;
+}
+
+.book-card .cover-wrap img {
+  object-fit: contain;
+  padding: 6px;
+}
+
+@media (max-width: 900px) {
+  .book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .book-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .book-card .cover-wrap {
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+  }
+
+  .book-card .cover-wrap img {
+    object-fit: contain;
+    padding: 5px;
+  }
+
+  .book-card .book-info {
+    min-width: 0;
+    padding: 7px;
+  }
+
+  .book-card .book-info h3 {
+    font-size: 14px;
+    line-height: 1.2;
+    margin: 4px 0 2px;
+    overflow-wrap: anywhere;
+  }
+
+  .book-card .book-info p {
+    font-size: 11px;
+    line-height: 1.2;
+  }
+
+  .book-card .price {
+    font-size: 16px;
+    margin: 3px 0;
+  }
+
+  .book-card .price del {
+    font-size: 10px;
+  }
+
+  .book-card .card-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    padding-top: 5px;
+  }
+
+  .book-card .card-actions .btn {
+    min-height: 34px;
+    padding: 4px 2px;
+    font-size: 10px;
+    line-height: 1.15;
+  }
+}
+
+@media (max-width: 380px) {
+  .book-card .book-info {
+    padding: 7px;
+  }
+
+  .book-card .book-info h3 {
+    font-size: 13px;
+  }
+
+  .book-card .card-actions .btn {
+    min-height: 34px;
+    font-size: 10px;
+  }
+}
+
+/* Do not animate the page entrance or scroll reveals. */
+.preloader {
+  display: none !important;
+}
+
+.reveal,
+.reveal.visible {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+}
