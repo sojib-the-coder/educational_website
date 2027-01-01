@@ -334,6 +334,7 @@ p { color: var(--muted); }
 /* ======================================== */
 
 
+
  :root {
   color-scheme: dark;
   --bg: #0b1120;
@@ -802,15 +803,42 @@ p { color: var(--muted); }
   .footer a.brand img[src="logo.png"] { width: 136px; }
 }
 
-.course-card > img.cover {
+/* Make the YouTube player fill its demo card without a tall blank area. */
+.demo-grid .demo-video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: var(--bg);
+}
+
+/* Course cards: three across on laptop and two across on phones. */
+.course-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.course-grid .course-card > img.cover {
+  display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
 }
 
-/* courses 9-10 css code stert  */
+@media (max-width: 900px) {
+  .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+
+
+/* courses 9-10 css code end */
 
 
 /* ============================================= */
